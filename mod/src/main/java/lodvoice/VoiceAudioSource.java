@@ -58,6 +58,8 @@ public final class VoiceAudioSource extends AudioSource {
   private volatile boolean voiceCurrentlyPlaying = false;
   private volatile Path lastPlayedClip = null;
   private float currentBgmScale = 1.0f;
+  private long lastDuckNanos = 0L;
+  private short[] chunkBuf = new short[0];
 
   public VoiceAudioSource() {
     super(8);
@@ -140,10 +142,18 @@ public final class VoiceAudioSource extends AudioSource {
     }
   }
 
-  /** Called every render frame to smoothly duck/restore Severed Chains BGM volume. */
+  /** Called every render frame to smoothly duck/restore Severed Chains BGM volume (frame-rate independent). */
   public void updateBgmDucking() {
+    final long now = System.nanoTime();
+    final float dtSec = this.lastDuckNanos == 0L
+      ? (1.0f / 60.0f)
+      : Math.max(0.001f, Math.min(0.1f, (now - this.lastDuckNanos) * 1.0e-9f));
+    this.lastDuckNanos = now;
+
     final float targetScale = this.voiceCurrentlyPlaying ? this.bgmDuckFactor : 1.0f;
-    final float step = targetScale < this.currentBgmScale ? 0.08f : 0.04f;
+    // Duck down rapidly (~4.8/s ≈ 0.08 per 60 FPS frame), restore smoothly (~2.4/s ≈ 0.04 per 60 FPS frame)
+    final float ratePerSec = targetScale < this.currentBgmScale ? 4.8f : 2.4f;
+    final float step = ratePerSec * dtSec;
     if(Math.abs(targetScale - this.currentBgmScale) <= step) {
       if(this.currentBgmScale != targetScale) {
         this.currentBgmScale = targetScale;
@@ -176,7 +186,10 @@ public final class VoiceAudioSource extends AudioSource {
 
       final int chunkSamples = Math.max(64, (this.sampleRate * CHUNK_MS / 1000) * this.channels);
       final int avail = Math.min(chunkSamples, this.samples.length - this.cursor);
-      final short[] out = new short[avail];
+      if(this.chunkBuf.length != avail) {
+        this.chunkBuf = new short[avail];
+      }
+      final short[] out = this.chunkBuf;
       final float masterVol = getMasterVolume();
       final float gain = this.voiceVolume * masterVol;
 
@@ -216,6 +229,8 @@ public final class VoiceAudioSource extends AudioSource {
 
   @Override
   protected void destroy() {
+    this.generation.incrementAndGet();
+    this.decodePool.shutdownNow();
     synchronized(this.playbackLock) {
       this.samples = null;
       this.voiceCurrentlyPlaying = false;

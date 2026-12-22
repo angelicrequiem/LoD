@@ -265,8 +265,9 @@ public final class LodAiVoiceMod {
 
   private static void startAsyncUpdateCheck() {
     final Thread t = new Thread(() -> {
+      HttpURLConnection conn = null;
       try {
-        final HttpURLConnection conn = (HttpURLConnection)URI.create(GITHUB_LATEST_API).toURL().openConnection();
+        conn = (HttpURLConnection)URI.create(GITHUB_LATEST_API).toURL().openConnection();
         conn.setRequestMethod("GET");
         conn.setConnectTimeout(5000);
         conn.setReadTimeout(5000);
@@ -295,6 +296,10 @@ public final class LodAiVoiceMod {
         }
       } catch(final Throwable ignored) {
         // Offline or network restricted — never disrupt gameplay
+      } finally {
+        if(conn != null) {
+          conn.disconnect();
+        }
       }
     }, "LOD_VOICE_UPDATE_CHECK");
     t.setDaemon(true);

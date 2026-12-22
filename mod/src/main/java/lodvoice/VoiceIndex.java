@@ -21,7 +21,7 @@ public final class VoiceIndex {
   private final Path voicesRoot;
   private final Path logPath;
   private final boolean debugLog;
-  private final Map<Long, String> entries = new HashMap<>();
+  private volatile Map<Long, String> entries = Map.of();
   private long lastModifiedMs = -1L;
 
   public VoiceIndex(final Path voicesRoot) {
@@ -67,8 +67,7 @@ public final class VoiceIndex {
           loaded.put(hash, relPath);
         }
       }
-      this.entries.clear();
-      this.entries.putAll(loaded);
+      this.entries = Map.copyOf(loaded);
       this.lastModifiedMs = mod;
       this.log("Loaded voice_index.tsv (" + this.entries.size() + " keys) from " + tsv);
     } catch(final Exception ignored) {

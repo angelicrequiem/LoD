@@ -601,8 +601,8 @@ class LoDInstallerApp(tk.Tk):
                 self.events.put(("update_none", "No GitHub Release published yet"))
             else:
                 self.events.put(("update_err", f"Update check HTTP {err.code}"))
-        except Exception as exc:
-            self.events.put(("update_err", f"Offline / update check unavailable"))
+        except Exception:
+            self.events.put(("update_err", "Offline / update check unavailable"))
 
     def start_install(self) -> None:
         if self.busy:
@@ -679,15 +679,55 @@ class LoDInstallerApp(tk.Tk):
                     self.events.put(("progress", (0.0, detail)))
         tmp.replace(dest)
 
+    def _verify_sha256_if_listed(self, file_path: Path, asset_name: str) -> None:
+        manifest_asset = self._find_release_asset("release_manifest.json")
+        if not manifest_asset:
+            return
+        try:
+            req = urllib.request.Request(
+                manifest_asset["browser_download_url"],
+                headers={"User-Agent": f"LoD-AI-Voice-Installer/{MOD_VERSION}"},
+            )
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                manifest = json.loads(resp.read().decode("utf-8"))
+            expected = str(((manifest.get("assets") or {}).get(asset_name) or {}).get("sha256") or "").lower()
+            if not expected:
+                return
+            self.events.put(("status", f"Verifying {asset_name} checksum..."))
+            h = hashlib.sha256()
+            with file_path.open("rb") as f:
+                while True:
+                    chunk = f.read(1024 * 1024)
+                    if not chunk:
+                        break
+                    h.update(chunk)
+            actual = h.hexdigest().lower()
+            if actual != expected:
+                raise RuntimeError(
+                    f"Checksum mismatch for {asset_name} (expected {expected[:12]}..., got {actual[:12]}...)."
+                )
+            self.events.put(("log", f"[verify] SHA-256 OK for {asset_name} ({actual[:12]}...)"))
+        except RuntimeError:
+            raise
+        except Exception:
+            # Non-fatal if manifest couldn't be fetched (e.g. rate limit / transient error)
+            pass
+
     def _extract_voices(self, zip_path: Path, voices_dir: Path) -> int:
         voices_dir.mkdir(parents=True, exist_ok=True)
+        root_resolved = voices_dir.resolve()
         with zipfile.ZipFile(zip_path, "r") as zf:
             members = [m for m in zf.infolist() if not m.is_dir()]
             total = max(1, len(members))
             for idx, member in enumerate(members, 1):
                 if self.cancel_flag.is_set():
                     raise RuntimeError("Cancelled by user.")
-                zf.extract(member, voices_dir)
+                target_path = (root_resolved / member.filename).resolve()
+                if not target_path.is_relative_to(root_resolved):
+                    raise RuntimeError(f"Unsafe path in archive rejected: {member.filename}")
+                target_path.parent.mkdir(parents=True, exist_ok=True)
+                with zf.open(member, "r") as src, target_path.open("wb") as dst:
+                    shutil.copyfileobj(src, dst, length=256 * 1024)
                 if idx == 1 or idx % 50 == 0 or idx == total:
                     pct = (idx / total) * 100.0
                     self.events.put(("progress", (pct, f"Extracting voices: {idx:,} / {total:,} files ({pct:.1f}%)")))
@@ -726,9 +766,13 @@ class LoDInstallerApp(tk.Tk):
                 ):
                     temp_dl_dir.mkdir(parents=True, exist_ok=True)
                     dl_jar = temp_dl_dir / JAR_NAME
-                    self._download_file(remote_jar["browser_download_url"], dl_jar, "Downloading JAR")
-                    shutil.copy2(dl_jar, dst_jar)
-                    self.events.put(("log", f"[mod] Downloaded & installed {dst_jar}"))
+                    try:
+                        self._download_file(remote_jar["browser_download_url"], dl_jar, "Downloading JAR")
+                        self._verify_sha256_if_listed(dl_jar, JAR_NAME)
+                        shutil.copy2(dl_jar, dst_jar)
+                        self.events.put(("log", f"[mod] Downloaded & installed {dst_jar}"))
+                    finally:
+                        dl_jar.unlink(missing_ok=True)
                 elif local_jar:
                     shutil.copy2(local_jar, dst_jar)
                     self.events.put(("progress", (100.0, f"Copied {local_jar.name}")))
@@ -771,11 +815,15 @@ class LoDInstallerApp(tk.Tk):
                             f"Choose your local .zip archive or upload '{VOICE_ARCHIVE_NAME}' to {GITHUB_RELEASES_URL}."
                         )
 
-                self.events.put(("status", "Extracting voice pack MP3s & index..."))
-                count = self._extract_voices(zip_to_extract, voices_dir)
-                self.events.put(("log", f"[voices] Extracted {count:,} files -> {voices_dir}"))
-                if cleanup_zip and zip_to_extract.is_file():
-                    zip_to_extract.unlink(missing_ok=True)
+                try:
+                    if zip_to_extract and cleanup_zip:
+                        self._verify_sha256_if_listed(zip_to_extract, VOICE_ARCHIVE_NAME)
+                    self.events.put(("status", "Extracting voice pack MP3s & index..."))
+                    count = self._extract_voices(zip_to_extract, voices_dir)
+                    self.events.put(("log", f"[voices] Extracted {count:,} files -> {voices_dir}"))
+                finally:
+                    if cleanup_zip and zip_to_extract and zip_to_extract.is_file():
+                        zip_to_extract.unlink(missing_ok=True)
 
             # 3. Record version stamp
             ver_file = mods_dir / "lod_ai_voice" / "installed_version.json"
