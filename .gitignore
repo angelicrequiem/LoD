@@ -1,0 +1,28 @@
+# Secrets & local environment
+.env
+.env.local
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated audio, caches, batch artifacts, and compiled JARs
+build/
+*.mp3
+*.wav
+*.jar
+*.class
+*.log
+*.tmp
+
+# Extracted copyrighted game script manifests (regenerated locally from user's Severed Chains install)
+scripts/*.json
+scripts/*.tmp
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

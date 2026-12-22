@@ -1,0 +1,73 @@
+# The Legend of Dragoon (1999) — Severed Chains AI Voice Mod & Pack Builder
+
+Turnkey AI voice acting pipeline and native **Severed Chains 3.0.0** Java mod for **The Legend of Dragoon**, powered by **Gemini 4 Hydrogen** (full-chapter AI Casting & Acting Director) and **Gemini 3.8 TTS** (custom Voice Design + 50%-off Batch API).
+
+> **Note:** This repository contains only the mod source code, casting configuration, and build pipeline. No copyrighted game scripts, ROM data, or generated audio files are included—everything is extracted locally from your own legal **Severed Chains** installation.
+
+## Features
+
+1. **Native Severed Chains Java Voice Mod** (`mod/src/main/java/lodvoice/` → `mods/lod_ai_voice.jar`):
+   - Built with Severed Chains' official ModLoader (`@Mod(id = "lod_ai_voice", version = "^3.0.0")`) — **zero core game JAR modifications**.
+   - Hooks live `legend.game.Text.textboxText_800bdf38[0..7]` pages (`HAS_NAME` speaker headers, `MULTIBOX`, and `BUTTON` page breaks) with dual-textbox deduplication.
+   - Multi-tier FNV-1a 64-bit lookup (`voice_index.tsv`) with **exact cut-level disambiguation (`SMxx_Cyyy`)** via `Scus94491BpeSegment_8005.submapCut_80052c30` so repeated phrases across cuts always match the right speaker.
+   - Asynchronous FFmpeg/JavaCV decoding on `GameEngine.AUDIO_THREAD` (OpenAL) with **click-free 35 ms fade-outs**, **smooth BGM ducking**, and **lossless real-time active-speech loudness normalization** (`-16 dBFS` RMS target + soft-knee peak limiter).
+   - Adds **AI Voice Acting**, **Voice Volume**, **Voice BGM Ducking**, and **Voice Loudness Normalization** to **Settings → Audio**, plus an editable **Replay Voice Line** hotkey (default **`F8`**) in **Controls**.
+2. **106-Voice High-Fantasy Casting Roster** (`config/cast.json` & `config/main_characters.json`):
+   - **9 Playable Characters** (`Dart Feld`, `Shana`, `Lavitz Slambert`, `Rose`, `Haschel`, `Albert`, `Meru`, `Kongol`, `Miranda`) and **5 Key NPCs & Villains** (`Lloyd`, `Zieg Feld / Emperor Diaz`, `Melbu Frahma`, `Emperor Doel`, `Lenus`).
+   - **69 Named Story NPCs & Bosses** across all 4 discs plus `Narrator`.
+   - **23 Gendered NPC Archetypes** (**13 Male** + **10 Female**) with strict gender enforcement across both the deterministic extractor and the AI Casting Director.
+3. **Full-Chapter Context Director & Selective Cutscene Context** (`src/cast_director.py`, `src/batch_tts.py`):
+   - Feeds entire submaps/chapters at once to `gemini-4-hydrogen` (1M-token context window) for cross-cut NPC continuity, gender accuracy, and conversational reaction beats.
+   - Applies concise `scene_context` reaction cues and optional verbatim Gemini 3.8 inline vocal tags (`<short pause>`, `<breath>`, `<gasp>`, `<sigh>`) selectively to story cutscenes while keeping standalone town NPC chatter lean.
+   - Built-in style safety sanitizer prevents accent/voice drift across lines.
+
+## Setup
+
+1. Install Python 3.11+ and dependencies:
+   ```powershell
+   python -m venv .venv
+   .\.venv\Scripts\pip.exe install -r requirements.txt
+   ```
+2. Copy `.env.example` to `.env` and add your `GEMINI_API_KEY`.
+3. Update `severed_chains_dir` and `install_dir` in `config/pack.json` if your Severed Chains installation is not at `C:\Recomp Library\severed-chains`.
+
+## Building the Voice Pack
+
+### Opening Slice (Quick Test)
+```powershell
+.\.venv\Scripts\python.exe src\build_pack.py extract --slice opening_slice
+.\.venv\Scripts\python.exe src\build_pack.py direct --slice opening_slice --all-lines --workers 4
+.\.venv\Scripts\python.exe src\batch_tts.py run --slice opening_slice --chunk-size 350 --install
+.\.venv\Scripts\python.exe src\build_pack.py verify --slice opening_slice
+```
+
+### Full 4-Disc Game (50% Off Gemini Batch API)
+```powershell
+.\.venv\Scripts\python.exe src\build_pack.py extract --slice full_game
+.\.venv\Scripts\python.exe src\build_pack.py direct --slice full_game --all-lines --workers 4
+.\.venv\Scripts\python.exe src\batch_tts.py run --slice full_game --chunk-size 400 --max-inflight 3 --install
+.\.venv\Scripts\python.exe src\build_pack.py verify --slice full_game
+```
+
+## Building the Severed Chains Java Mod
+
+Compiles `mod/src/main/java/lodvoice/*.java` using Severed Chains' bundled JDK 25 (`--release 21`) and installs `mods/lod_ai_voice.jar`:
+
+```powershell
+.\.venv\Scripts\python.exe mod\build_mod.py
+```
+
+## Running Tests
+
+```powershell
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+```
+
+## Debugging In-Game
+
+Set `LOD_VOICE_LOG=1` before launching Severed Chains to log live `(cut, speaker, text) -> MP3` lookups to `mods/lod_ai_voice/lod_voice.log`:
+
+```powershell
+$env:LOD_VOICE_LOG = "1"
+.\launch.bat
+```

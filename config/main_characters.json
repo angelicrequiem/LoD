@@ -1,0 +1,164 @@
+{
+  "project": "The Legend of Dragoon (1999)",
+  "era_and_tone": "Epic turn-of-the-millennium high-fantasy JRPG; earnest theatrical heroism, ancient tragic weight, and distinct vocal archetypes ranging from chivalric nobility to booming power and cold ethereal menace",
+  "voice_casting": {
+    "playable_characters": {
+      "Dart Feld": {
+        "role": "Red-Eyed Dragoon / Protagonist",
+        "gender": "Male",
+        "age_range": "Early 20s (23)",
+        "pitch": "Mid-range heroic tenor",
+        "timbre": "Clear, earnest, slightly rugged with youthful determination",
+        "accent": "General American (grounded, direct)",
+        "pacing": "Steady and purposeful; quickens with passionate intensity during combat or when defending allies",
+        "tone_and_delivery": "Steadfast, hot-blooded when provoked, and fiercely protective, carrying an underlying quiet grief from his five-year hunt for the Black Monster",
+        "voice_direction_prompt": "Speak as a determined 23-year-old fantasy swordsman with a clear, slightly rugged mid-range tenor and a General American accent. Keep the delivery earnest, direct, and grounded, shifting naturally from warm, understated loyalty in quiet moments to fierce, driven intensity when confronting enemies or calling out Dragoon attacks."
+      },
+      "Shana": {
+        "role": "White Silver Dragoon / Archer",
+        "gender": "Female",
+        "age_range": "Late teens (18)",
+        "pitch": "High, bright lyric soprano",
+        "timbre": "Soft, crystalline, gentle, and warm",
+        "accent": "General American (soft, pastoral)",
+        "pacing": "Gentle and slightly hesitant when shy, steadying into clear, heartfelt resolve when standing her ground",
+        "tone_and_delivery": "Kind-hearted, devoted, and empathetic, with a quiet inner bravery that surprises those who underestimate her",
+        "voice_direction_prompt": "Speak as a compassionate 18-year-old village girl with a soft, bright soprano voice and a gentle General American accent. Maintain a warm, earnest, and slightly tender delivery that projects quiet, unwavering devotion and courage when protecting the people she loves."
+      },
+      "Lavitz Slambert": {
+        "role": "Jade Dragoon / Head of the 1st Knighthood of Basil",
+        "gender": "Male",
+        "age_range": "Early-to-mid 30s (34)",
+        "pitch": "Warm, resonant baritone",
+        "timbre": "Rich, noble, hearty, and reassuring",
+        "accent": "Refined British or light Mid-Atlantic (chivalric without sounding snobbish)",
+        "pacing": "Measured, confident, and upright; deliberate when speaking of duty, relaxed and booming when sharing camaraderie",
+        "tone_and_delivery": "Chivalrous, fiercely loyal, and big-hearted—an older-brother figure who balances battlefield dignity with genuine warmth and humility",
+        "voice_direction_prompt": "Speak as a noble, 34-year-old knight commander with a rich, warm baritone and a light, chivalric British-inflected accent. Keep the pacing steady and upright, projecting hearty brotherhood and reassuring warmth in casual conversation, and booming, unshakable honor in battle."
+      },
+      "Rose": {
+        "role": "Darkness Dragoon / Ancient Warrior",
+        "gender": "Female",
+        "age_range": "Ageless (appears late 20s to early 30s; over 11,000 years old)",
+        "pitch": "Low, cool contralto / deep alto",
+        "timbre": "Smooth, smoky, world-weary, and razor-sharp",
+        "accent": "Crisp, understated Transatlantic or subtle British",
+        "pacing": "Unrushed, economical, and controlled; wastes no words, pausing with heavy, knowing stillness",
+        "tone_and_delivery": "Stoic, pragmatic, and emotionally guarded, carrying millennia of burden and ruthlessness with only rare, guarded flashes of sorrow",
+        "voice_direction_prompt": "Speak as a centuries-old, battle-hardened female warrior with a low, cool contralto voice and a crisp, understated Transatlantic accent. Keep the pacing unhurried, economical, and tightly controlled—delivering lines with stoic, unsentimental authority and a faint undercurrent of ancient weariness."
+      },
+      "Haschel": {
+        "role": "Violet Dragoon / Martial Arts Master",
+        "gender": "Male",
+        "age_range": "60s (60)",
+        "pitch": "Mid-low gravelly baritone",
+        "timbre": "Rough, booming, jovial, and weathered",
+        "accent": "General American (earthy, seasoned brawler)",
+        "pacing": "Lively, punchy, and energetic during banter; drops into slow, heavy sincerity when reflecting on his daughter or the past",
+        "tone_and_delivery": "Boisterous, playful, and teasing like a mischievous grandpa, masking deep regret and the fierce discipline of a lifelong martial arts master",
+        "voice_direction_prompt": "Speak as a boisterous, 60-year-old martial arts master with a rough, gravelly baritone and an earthy General American accent. Keep the energy lively, jovial, and teasing during banter, but allow the voice to drop into weathered, quiet gravity when speaking of loss or offering wisdom."
+      },
+      "Albert": {
+        "role": "Jade Dragoon / King of Basil",
+        "gender": "Male",
+        "age_range": "Mid-20s (26)",
+        "pitch": "Clean, regal lyric baritone / high baritone",
+        "timbre": "Polished, articulate, poised, and earnest",
+        "accent": "Formal Received Pronunciation (aristocratic British)",
+        "pacing": "Composed, formal, and deliberate; speaks with diplomatic clarity even under immense pressure",
+        "tone_and_delivery": "Scholarly, courteous, and deeply burdened by royal duty, striving to live up to both his crown and his best friend's legacy",
+        "voice_direction_prompt": "Speak as a dignified, 26-year-old scholar-king with a clean, articulate baritone and formal Received Pronunciation. Maintain composed, deliberate pacing and courteous diplomatic poise, infusing moments of battle or grief with restrained, deeply felt resolve."
+      },
+      "Meru": {
+        "role": "Blue Sea Dragoon / Wingly Dancer",
+        "gender": "Female",
+        "age_range": "Mid-teens (16)",
+        "pitch": "High, sparkly, youthful soprano",
+        "timbre": "Bright, bubbly, expressive, and slightly cheeky",
+        "accent": "General American (peppy, animated)",
+        "pacing": "Fast, bouncy, and melodic; jumps up in pitch when excited, slows down sharply when hiding her homesickness or secret",
+        "tone_and_delivery": "Energetic, mischievous, and endlessly optimistic on the surface, using humor and exuberance to mask loneliness and guilt",
+        "voice_direction_prompt": "Speak as an exuberant, 16-year-old dancer with a bright, sparkly high soprano voice and an animated General American accent. Keep the pacing fast, bouncy, and playfully teasing, letting the high energy drop into sudden, fragile quietness whenever vulnerability slips through."
+      },
+      "Kongol": {
+        "role": "Golden Dragoon / Last of the Gigantos",
+        "gender": "Male",
+        "age_range": "Late 30s (37)",
+        "pitch": "Very deep, rumbling bass",
+        "timbre": "Massive, gravelly, resonant, and chest-heavy",
+        "accent": "Slightly stilted, heavy-consonant neutral accent (speaks in simple, direct phrasing)",
+        "pacing": "Slow, deliberate, and thunderous; short, blunt sentences with heavy pauses",
+        "tone_and_delivery": "Intimidating and fierce in combat, yet straightforward, deeply honorable, and surprisingly gentle toward allies he respects",
+        "voice_direction_prompt": "Speak as a towering, battle-scarred giant warrior with a very deep, rumbling bass voice and a heavy, gravelly chest resonance. Use slow, deliberate pacing and blunt, direct phrasing—projecting thunderous power in combat and simple, heartfelt loyalty toward trusted companions."
+      },
+      "Miranda": {
+        "role": "White Silver Dragoon / First Sacred Sister of Mille Seseau",
+        "gender": "Female",
+        "age_range": "Mid-20s (25)",
+        "pitch": "Mid-range assertive mezzo-soprano",
+        "timbre": "Crisp, commanding, sharp-edged, and confident",
+        "accent": "General American or crisp Mid-Atlantic",
+        "pacing": "Brisk, forceful, and decisive; snaps quickly when annoyed, softens reluctantly when her guarded empathy shows",
+        "tone_and_delivery": "Fierce, hot-tempered, and fiercely independent, hiding deep childhood scars behind militant discipline and sharp bluntness",
+        "voice_direction_prompt": "Speak as a fierce, 25-year-old royal guard commander with a crisp, assertive mezzo-soprano voice and a sharp, commanding cadence. Keep the pacing brisk and decisive with a fiery, no-nonsense edge, softening only briefly when genuine compassion breaks through her tough exterior."
+      }
+    },
+    "key_npcs_and_villains": {
+      "Lloyd": {
+        "role": "Wingly Swordsman / Rival",
+        "gender": "Male",
+        "age_range": "Appears mid-to-late 20s",
+        "pitch": "Smooth, cool tenor-baritone",
+        "timbre": "Silky, detached, aloof, and razor-clean",
+        "accent": "Refined Transatlantic / understated British",
+        "pacing": "Unhurried, effortless, and eerily calm; never rushes, speaking as though victory is already decided",
+        "tone_and_delivery": "Coldly polite, superior, and enigmatic, hiding a tragic, misguided idealism beneath an icy exterior",
+        "voice_direction_prompt": "Speak as an enigmatic, supremely confident swordsman with a smooth, cool tenor-baritone and a refined, understated British accent. Keep the pacing unhurried and eerily calm, delivering lines with silky, detached composure and quiet, condescending precision."
+      },
+      "Zieg Feld (Emperor Diaz)": {
+        "role": "Original Red-Eyed Dragoon / Dart's Father",
+        "gender": "Male",
+        "age_range": "Mid-40s",
+        "pitch": "Deep, commanding baritone",
+        "timbre": "Resonant, seasoned, authoritative, and grave",
+        "accent": "Neutral / lightly refined Mid-Atlantic",
+        "pacing": "Measured, heavy, and regal; speaks with the weight of an ancient general",
+        "tone_and_delivery": "Heroic and deeply compassionate as his true self, shifting to cold, implacable, and darkly grand when possessed as Emperor Diaz",
+        "voice_direction_prompt": "Speak as a seasoned, legendary warrior-father with a deep, resonant baritone and a stately Mid-Atlantic cadence. Keep the pacing measured and authoritative—projecting warm, resolute nobility as Zieg, or cold, towering, fatalistic grandeur when speaking in his persona as Emperor Diaz."
+      },
+      "Melbu Frahma": {
+        "role": "Ancient Wingly Dictator / Main Antagonist",
+        "gender": "Male",
+        "age_range": "Ageless (over 11,000 years old)",
+        "pitch": "Rich, piercing dramatic baritone (shifts higher with manic god-complex fervor)",
+        "timbre": "Imperious, echoing, theatrical, and dripping with contempt",
+        "accent": "Elevated, archaic aristocratic British (RP)",
+        "pacing": "Grand, ceremonial, and booming, swelling into sweeping, fanatical crescendos",
+        "tone_and_delivery": "Supremely arrogant, tyrannical, and messianic—viewing humanity as insects and himself as the rightful god of creation",
+        "voice_direction_prompt": "Speak as an ancient, megalomaniacal sorcerer-emperor with a rich, imperious baritone and an elevated, archaic British accent. Deliver lines with grand, ceremonial pacing and dripping aristocratic contempt, swelling into booming, fanatical god-complex intensity during climactic speeches."
+      },
+      "Emperor Doel": {
+        "role": "Emperor of Sandora / Violet Dragoon",
+        "gender": "Male",
+        "age_range": "40s to 50s",
+        "pitch": "Deep, stern bass-baritone",
+        "timbre": "Heavy, iron-willed, resonant, and slightly gravelly",
+        "accent": "Formal, commanding British",
+        "pacing": "Slow, forceful, and uncompromising",
+        "tone_and_delivery": "Ruthless, ambitious, and proudly militant—a tyrant who genuinely believes strength and iron rule are the only paths to a better world",
+        "voice_direction_prompt": "Speak as a ruthless, iron-willed conqueror king with a deep, stern bass-baritone and a formal, commanding British accent. Keep the pacing slow, heavy, and uncompromising, projecting absolute martial authority and proud conviction without ever sounding frantic."
+      },
+      "Lenus": {
+        "role": "Wingly Agent / Lloyd's Devotee",
+        "gender": "Female",
+        "age_range": "Early 20s",
+        "pitch": "Mid-high sharp soprano",
+        "timbre": "Sly, teasing, slightly breathy, with a sudden venomous edge",
+        "accent": "Crisp, playful Transatlantic",
+        "pacing": "Quick, agile, and taunting; lingers playfully on insults before snapping into fierce, obsessive fury",
+        "tone_and_delivery": "Flirtatious, arrogant, and mocking toward enemies, turning fiercely devoted and dangerously unhinged when defending Lloyd",
+        "voice_direction_prompt": "Speak as a sly, volatile young villainess with a sharp mid-high soprano voice and a crisp, playful Transatlantic accent. Use agile, taunting pacing—balancing mocking, flirtatious arrogance with sudden bursts of venomous, fiercely protective fury."
+      }
+    }
+  }
+}

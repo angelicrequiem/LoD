@@ -1,0 +1,1865 @@
+{
+  "dart": {
+    "display_name": "Dart Feld",
+    "role": "main",
+    "gender": "MALE",
+    "prebuilt_voice": "Fenrir",
+    "default_style": "earnest, determined, grounded heroic swordsman",
+    "aliases": [
+      "Dart",
+      "Dart Feld"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "Speak as a determined 23-year-old fantasy swordsman with a clear, slightly rugged mid-range tenor and a General American accent. Keep the delivery earnest, direct, and grounded, shifting naturally from warm, understated loyalty in quiet moments to fierce, driven intensity when confronting enemies or calling out Dragoon attacks.",
+      "api_prompt": "A 23-year-old male fantasy swordsman speaking clear American English with a clean, youthful mid-range tenor voice. Direct, earnest, grounded heroic delivery with crisp studio-clear articulation, steady pitch, and zero rasp or breathiness."
+    },
+    "dictionary": {
+      "role": "Red-Eyed Dragoon / Protagonist",
+      "gender": "Male",
+      "age_range": "Early 20s (23)",
+      "pitch": "Mid-range heroic tenor",
+      "timbre": "Clear, earnest, slightly rugged with youthful determination",
+      "accent": "General American (grounded, direct)",
+      "pacing": "Steady and purposeful; quickens with passionate intensity during combat or when defending allies",
+      "tone_and_delivery": "Steadfast, hot-blooded when provoked, and fiercely protective, carrying an underlying quiet grief from his five-year hunt for the Black Monster",
+      "voice_direction_prompt": "Speak as a determined 23-year-old fantasy swordsman with a clear, slightly rugged mid-range tenor and a General American accent. Keep the delivery earnest, direct, and grounded, shifting naturally from warm, understated loyalty in quiet moments to fierce, driven intensity when confronting enemies or calling out Dragoon attacks."
+    }
+  },
+  "shana": {
+    "display_name": "Shana",
+    "role": "main",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Leda",
+    "default_style": "warm, gentle, earnest, quietly devoted",
+    "aliases": [
+      "Shana"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-US",
+      "prompt": "Speak as a compassionate 18-year-old village girl with a soft, bright soprano voice and a gentle General American accent. Maintain a warm, earnest, and slightly tender delivery that projects quiet, unwavering devotion and courage when protecting the people she loves."
+    },
+    "dictionary": {
+      "role": "White Silver Dragoon / Archer",
+      "gender": "Female",
+      "age_range": "Late teens (18)",
+      "pitch": "High, bright lyric soprano",
+      "timbre": "Soft, crystalline, gentle, and warm",
+      "accent": "General American (soft, pastoral)",
+      "pacing": "Gentle and slightly hesitant when shy, steadying into clear, heartfelt resolve when standing her ground",
+      "tone_and_delivery": "Kind-hearted, devoted, and empathetic, with a quiet inner bravery that surprises those who underestimate her",
+      "voice_direction_prompt": "Speak as a compassionate 18-year-old village girl with a soft, bright soprano voice and a gentle General American accent. Maintain a warm, earnest, and slightly tender delivery that projects quiet, unwavering devotion and courage when protecting the people she loves."
+    }
+  },
+  "lavitz": {
+    "display_name": "Lavitz Slambert",
+    "role": "main",
+    "gender": "MALE",
+    "prebuilt_voice": "Orus",
+    "default_style": "chivalrous, warm, noble, reassuring brotherhood",
+    "aliases": [
+      "Lavitz",
+      "Lavitz Slambert"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-GB",
+      "prompt": "Speak as a noble, 34-year-old knight commander with a rich, warm baritone and a light, chivalric British-inflected accent. Keep the pacing steady and upright, projecting hearty brotherhood and reassuring warmth in casual conversation, and booming, unshakable honor in battle."
+    },
+    "dictionary": {
+      "role": "Jade Dragoon / Head of the 1st Knighthood of Basil",
+      "gender": "Male",
+      "age_range": "Early-to-mid 30s (34)",
+      "pitch": "Warm, resonant baritone",
+      "timbre": "Rich, noble, hearty, and reassuring",
+      "accent": "Refined British or light Mid-Atlantic (chivalric without sounding snobbish)",
+      "pacing": "Measured, confident, and upright; deliberate when speaking of duty, relaxed and booming when sharing camaraderie",
+      "tone_and_delivery": "Chivalrous, fiercely loyal, and big-hearted—an older-brother figure who balances battlefield dignity with genuine warmth and humility",
+      "voice_direction_prompt": "Speak as a noble, 34-year-old knight commander with a rich, warm baritone and a light, chivalric British-inflected accent. Keep the pacing steady and upright, projecting hearty brotherhood and reassuring warmth in casual conversation, and booming, unshakable honor in battle."
+    }
+  },
+  "rose": {
+    "display_name": "Rose",
+    "role": "main",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Erinome",
+    "default_style": "cool, stoic, economical, ancient weariness",
+    "aliases": [
+      "Rose",
+      "Black Monster"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-GB",
+      "prompt": "Speak as a centuries-old, battle-hardened female warrior with a low, cool contralto voice and a crisp, understated Transatlantic accent. Keep the pacing unhurried, economical, and tightly controlled—delivering lines with stoic, unsentimental authority and a faint undercurrent of ancient weariness."
+    },
+    "dictionary": {
+      "role": "Darkness Dragoon / Ancient Warrior",
+      "gender": "Female",
+      "age_range": "Ageless (appears late 20s to early 30s; over 11,000 years old)",
+      "pitch": "Low, cool contralto / deep alto",
+      "timbre": "Smooth, smoky, world-weary, and razor-sharp",
+      "accent": "Crisp, understated Transatlantic or subtle British",
+      "pacing": "Unrushed, economical, and controlled; wastes no words, pausing with heavy, knowing stillness",
+      "tone_and_delivery": "Stoic, pragmatic, and emotionally guarded, carrying millennia of burden and ruthlessness with only rare, guarded flashes of sorrow",
+      "voice_direction_prompt": "Speak as a centuries-old, battle-hardened female warrior with a low, cool contralto voice and a crisp, understated Transatlantic accent. Keep the pacing unhurried, economical, and tightly controlled—delivering lines with stoic, unsentimental authority and a faint undercurrent of ancient weariness."
+    }
+  },
+  "haschel": {
+    "display_name": "Haschel",
+    "role": "main",
+    "gender": "MALE",
+    "prebuilt_voice": "Gacrux",
+    "default_style": "boisterous, jovial, gravelly martial arts master",
+    "aliases": [
+      "Haschel",
+      "Old Man Haschel"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "Speak as a boisterous, 60-year-old martial arts master with a rough, gravelly baritone and an earthy General American accent. Keep the energy lively, jovial, and teasing during banter, but allow the voice to drop into weathered, quiet gravity when speaking of loss or offering wisdom."
+    },
+    "dictionary": {
+      "role": "Violet Dragoon / Martial Arts Master",
+      "gender": "Male",
+      "age_range": "60s (60)",
+      "pitch": "Mid-low gravelly baritone",
+      "timbre": "Rough, booming, jovial, and weathered",
+      "accent": "General American (earthy, seasoned brawler)",
+      "pacing": "Lively, punchy, and energetic during banter; drops into slow, heavy sincerity when reflecting on his daughter or the past",
+      "tone_and_delivery": "Boisterous, playful, and teasing like a mischievous grandpa, masking deep regret and the fierce discipline of a lifelong martial arts master",
+      "voice_direction_prompt": "Speak as a boisterous, 60-year-old martial arts master with a rough, gravelly baritone and an earthy General American accent. Keep the energy lively, jovial, and teasing during banter, but allow the voice to drop into weathered, quiet gravity when speaking of loss or offering wisdom."
+    }
+  },
+  "albert": {
+    "display_name": "Albert",
+    "role": "main",
+    "gender": "MALE",
+    "prebuilt_voice": "Algenib",
+    "default_style": "regal, poised, articulate, courteous scholar-king",
+    "aliases": [
+      "Albert",
+      "King Albert"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-GB",
+      "prompt": "Speak as a dignified, 26-year-old scholar-king with a clean, articulate baritone and formal Received Pronunciation. Maintain composed, deliberate pacing and courteous diplomatic poise, infusing moments of battle or grief with restrained, deeply felt resolve."
+    },
+    "dictionary": {
+      "role": "Jade Dragoon / King of Basil",
+      "gender": "Male",
+      "age_range": "Mid-20s (26)",
+      "pitch": "Clean, regal lyric baritone / high baritone",
+      "timbre": "Polished, articulate, poised, and earnest",
+      "accent": "Formal Received Pronunciation (aristocratic British)",
+      "pacing": "Composed, formal, and deliberate; speaks with diplomatic clarity even under immense pressure",
+      "tone_and_delivery": "Scholarly, courteous, and deeply burdened by royal duty, striving to live up to both his crown and his best friend's legacy",
+      "voice_direction_prompt": "Speak as a dignified, 26-year-old scholar-king with a clean, articulate baritone and formal Received Pronunciation. Maintain composed, deliberate pacing and courteous diplomatic poise, infusing moments of battle or grief with restrained, deeply felt resolve."
+    }
+  },
+  "meru": {
+    "display_name": "Meru",
+    "role": "main",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Zephyr",
+    "default_style": "bright, bubbly, cheeky, bouncy enthusiasm",
+    "aliases": [
+      "Meru"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-US",
+      "prompt": "Speak as an exuberant, 16-year-old dancer with a bright, sparkly high soprano voice and an animated General American accent. Keep the pacing fast, bouncy, and playfully teasing, letting the high energy drop into sudden, fragile quietness whenever vulnerability slips through."
+    },
+    "dictionary": {
+      "role": "Blue Sea Dragoon / Wingly Dancer",
+      "gender": "Female",
+      "age_range": "Mid-teens (16)",
+      "pitch": "High, sparkly, youthful soprano",
+      "timbre": "Bright, bubbly, expressive, and slightly cheeky",
+      "accent": "General American (peppy, animated)",
+      "pacing": "Fast, bouncy, and melodic; jumps up in pitch when excited, slows down sharply when hiding her homesickness or secret",
+      "tone_and_delivery": "Energetic, mischievous, and endlessly optimistic on the surface, using humor and exuberance to mask loneliness and guilt",
+      "voice_direction_prompt": "Speak as an exuberant, 16-year-old dancer with a bright, sparkly high soprano voice and an animated General American accent. Keep the pacing fast, bouncy, and playfully teasing, letting the high energy drop into sudden, fragile quietness whenever vulnerability slips through."
+    }
+  },
+  "kongol": {
+    "display_name": "Kongol",
+    "role": "main",
+    "gender": "MALE",
+    "prebuilt_voice": "Charon",
+    "default_style": "deep, slow, rumbling, blunt honorable giant",
+    "aliases": [
+      "Kongol"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "Speak as a towering, battle-scarred giant warrior with a very deep, rumbling bass voice and a heavy, gravelly chest resonance. Use slow, deliberate pacing and blunt, direct phrasing—projecting thunderous power in combat and simple, heartfelt loyalty toward trusted companions."
+    },
+    "dictionary": {
+      "role": "Golden Dragoon / Last of the Gigantos",
+      "gender": "Male",
+      "age_range": "Late 30s (37)",
+      "pitch": "Very deep, rumbling bass",
+      "timbre": "Massive, gravelly, resonant, and chest-heavy",
+      "accent": "Slightly stilted, heavy-consonant neutral accent (speaks in simple, direct phrasing)",
+      "pacing": "Slow, deliberate, and thunderous; short, blunt sentences with heavy pauses",
+      "tone_and_delivery": "Intimidating and fierce in combat, yet straightforward, deeply honorable, and surprisingly gentle toward allies he respects",
+      "voice_direction_prompt": "Speak as a towering, battle-scarred giant warrior with a very deep, rumbling bass voice and a heavy, gravelly chest resonance. Use slow, deliberate pacing and blunt, direct phrasing—projecting thunderous power in combat and simple, heartfelt loyalty toward trusted companions."
+    }
+  },
+  "miranda": {
+    "display_name": "Miranda",
+    "role": "main",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Kore",
+    "default_style": "crisp, fierce, brisk, commanding authority",
+    "aliases": [
+      "Miranda",
+      "First Sacred Sister Miranda"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-US",
+      "prompt": "Speak as a fierce, 25-year-old royal guard commander with a crisp, assertive mezzo-soprano voice and a sharp, commanding cadence. Keep the pacing brisk and decisive with a fiery, no-nonsense edge, softening only briefly when genuine compassion breaks through her tough exterior.",
+      "api_prompt": "A fierce 25-year-old woman speaking clear American English with a crisp, assertive female mezzo-soprano voice. Brisk, confident, sharp-edged feminine delivery with commanding poise and clear studio articulation."
+    },
+    "dictionary": {
+      "role": "White Silver Dragoon / First Sacred Sister of Mille Seseau",
+      "gender": "Female",
+      "age_range": "Mid-20s (25)",
+      "pitch": "Mid-range assertive mezzo-soprano",
+      "timbre": "Crisp, commanding, sharp-edged, and confident",
+      "accent": "General American or crisp Mid-Atlantic",
+      "pacing": "Brisk, forceful, and decisive; snaps quickly when annoyed, softens reluctantly when her guarded empathy shows",
+      "tone_and_delivery": "Fierce, hot-tempered, and fiercely independent, hiding deep childhood scars behind militant discipline and sharp bluntness",
+      "voice_direction_prompt": "Speak as a fierce, 25-year-old royal guard commander with a crisp, assertive mezzo-soprano voice and a sharp, commanding cadence. Keep the pacing brisk and decisive with a fiery, no-nonsense edge, softening only briefly when genuine compassion breaks through her tough exterior."
+    }
+  },
+  "lloyd": {
+    "display_name": "Lloyd",
+    "role": "main",
+    "gender": "MALE",
+    "prebuilt_voice": "Rasalgethi",
+    "default_style": "silky, detached, eerily calm, coldly polite",
+    "aliases": [
+      "Lloyd",
+      "Silver Haired Man",
+      "Man in Hood",
+      "Hooded Man"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-GB",
+      "prompt": "Speak as an enigmatic, supremely confident swordsman with a smooth, cool tenor-baritone and a refined, understated British accent. Keep the pacing unhurried and eerily calm, delivering lines with silky, detached composure and quiet, condescending precision."
+    },
+    "dictionary": {
+      "role": "Wingly Swordsman / Rival",
+      "gender": "Male",
+      "age_range": "Appears mid-to-late 20s",
+      "pitch": "Smooth, cool tenor-baritone",
+      "timbre": "Silky, detached, aloof, and razor-clean",
+      "accent": "Refined Transatlantic / understated British",
+      "pacing": "Unhurried, effortless, and eerily calm; never rushes, speaking as though victory is already decided",
+      "tone_and_delivery": "Coldly polite, superior, and enigmatic, hiding a tragic, misguided idealism beneath an icy exterior",
+      "voice_direction_prompt": "Speak as an enigmatic, supremely confident swordsman with a smooth, cool tenor-baritone and a refined, understated British accent. Keep the pacing unhurried and eerily calm, delivering lines with silky, detached composure and quiet, condescending precision."
+    }
+  },
+  "zieg": {
+    "display_name": "Zieg Feld (Emperor Diaz)",
+    "role": "main",
+    "gender": "MALE",
+    "prebuilt_voice": "Enceladus",
+    "default_style": "deep, stately, authoritative ancient warrior",
+    "aliases": [
+      "Zieg",
+      "Zieg Feld",
+      "Emperor Diaz",
+      "Diaz"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "Speak as a seasoned, legendary warrior-father with a deep, resonant baritone and a stately Mid-Atlantic cadence. Keep the pacing measured and authoritative—projecting warm, resolute nobility as Zieg, or cold, towering, fatalistic grandeur when speaking in his persona as Emperor Diaz."
+    },
+    "dictionary": {
+      "role": "Original Red-Eyed Dragoon / Dart's Father",
+      "gender": "Male",
+      "age_range": "Mid-40s",
+      "pitch": "Deep, commanding baritone",
+      "timbre": "Resonant, seasoned, authoritative, and grave",
+      "accent": "Neutral / lightly refined Mid-Atlantic",
+      "pacing": "Measured, heavy, and regal; speaks with the weight of an ancient general",
+      "tone_and_delivery": "Heroic and deeply compassionate as his true self, shifting to cold, implacable, and darkly grand when possessed as Emperor Diaz",
+      "voice_direction_prompt": "Speak as a seasoned, legendary warrior-father with a deep, resonant baritone and a stately Mid-Atlantic cadence. Keep the pacing measured and authoritative—projecting warm, resolute nobility as Zieg, or cold, towering, fatalistic grandeur when speaking in his persona as Emperor Diaz."
+    }
+  },
+  "melbu_frahma": {
+    "display_name": "Melbu Frahma",
+    "role": "main",
+    "gender": "MALE",
+    "prebuilt_voice": "Orus",
+    "default_style": "imperious, ceremonial, dripping aristocratic contempt",
+    "aliases": [
+      "Melbu",
+      "Melbu Frahma",
+      "Frahma"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-GB",
+      "prompt": "Speak as an ancient, megalomaniacal sorcerer-emperor with a rich, imperious baritone and an elevated, archaic British accent. Deliver lines with grand, ceremonial pacing and dripping aristocratic contempt, swelling into booming, fanatical god-complex intensity during climactic speeches."
+    },
+    "dictionary": {
+      "role": "Ancient Wingly Dictator / Main Antagonist",
+      "gender": "Male",
+      "age_range": "Ageless (over 11,000 years old)",
+      "pitch": "Rich, piercing dramatic baritone (shifts higher with manic god-complex fervor)",
+      "timbre": "Imperious, echoing, theatrical, and dripping with contempt",
+      "accent": "Elevated, archaic aristocratic British (RP)",
+      "pacing": "Grand, ceremonial, and booming, swelling into sweeping, fanatical crescendos",
+      "tone_and_delivery": "Supremely arrogant, tyrannical, and messianic—viewing humanity as insects and himself as the rightful god of creation",
+      "voice_direction_prompt": "Speak as an ancient, megalomaniacal sorcerer-emperor with a rich, imperious baritone and an elevated, archaic British accent. Deliver lines with grand, ceremonial pacing and dripping aristocratic contempt, swelling into booming, fanatical god-complex intensity during climactic speeches."
+    }
+  },
+  "emperor_doel": {
+    "display_name": "Emperor Doel",
+    "role": "main",
+    "gender": "MALE",
+    "prebuilt_voice": "Charon",
+    "default_style": "stern, slow, iron-willed martial authority",
+    "aliases": [
+      "Doel",
+      "Emperor Doel",
+      "Imperial Majesty Doel"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-GB",
+      "prompt": "Speak as a ruthless, iron-willed conqueror king with a deep, stern bass-baritone and a formal, commanding British accent. Keep the pacing slow, heavy, and uncompromising, projecting absolute martial authority and proud conviction without ever sounding frantic."
+    },
+    "dictionary": {
+      "role": "Emperor of Sandora / Violet Dragoon",
+      "gender": "Male",
+      "age_range": "40s to 50s",
+      "pitch": "Deep, stern bass-baritone",
+      "timbre": "Heavy, iron-willed, resonant, and slightly gravelly",
+      "accent": "Formal, commanding British",
+      "pacing": "Slow, forceful, and uncompromising",
+      "tone_and_delivery": "Ruthless, ambitious, and proudly militant—a tyrant who genuinely believes strength and iron rule are the only paths to a better world",
+      "voice_direction_prompt": "Speak as a ruthless, iron-willed conqueror king with a deep, stern bass-baritone and a formal, commanding British accent. Keep the pacing slow, heavy, and uncompromising, projecting absolute martial authority and proud conviction without ever sounding frantic."
+    }
+  },
+  "lenus": {
+    "display_name": "Lenus",
+    "role": "main",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Despina",
+    "default_style": "sly, taunting, playful arrogance with venomous edge",
+    "aliases": [
+      "Lenus"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-US",
+      "prompt": "Speak as a sly, volatile young villainess with a sharp mid-high soprano voice and a crisp, playful Transatlantic accent. Use agile, taunting pacing—balancing mocking, flirtatious arrogance with sudden bursts of venomous, fiercely protective fury."
+    },
+    "dictionary": {
+      "role": "Wingly Agent / Lloyd's Devotee",
+      "gender": "Female",
+      "age_range": "Early 20s",
+      "pitch": "Mid-high sharp soprano",
+      "timbre": "Sly, teasing, slightly breathy, with a sudden venomous edge",
+      "accent": "Crisp, playful Transatlantic",
+      "pacing": "Quick, agile, and taunting; lingers playfully on insults before snapping into fierce, obsessive fury",
+      "tone_and_delivery": "Flirtatious, arrogant, and mocking toward enemies, turning fiercely devoted and dangerously unhinged when defending Lloyd",
+      "voice_direction_prompt": "Speak as a sly, volatile young villainess with a sharp mid-high soprano voice and a crisp, playful Transatlantic accent. Use agile, taunting pacing—balancing mocking, flirtatious arrogance with sudden bursts of venomous, fiercely protective fury."
+    }
+  },
+  "fruegel": {
+    "display_name": "Warden Fruegel",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Gacrux",
+    "default_style": "brutal, sneering, booming, sadistic",
+    "aliases": [
+      "Fruegel",
+      "Warden Fruegel"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A brutal, sadistic middle-aged prison warden in his forties with a rough, sneering, booming bass-baritone and cruel, bullying cadence."
+    }
+  },
+  "greham": {
+    "display_name": "Greham",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Umbriel",
+    "default_style": "bitter, raspy, brooding, treacherous",
+    "aliases": [
+      "Greham"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-GB",
+      "prompt": "A bitter, treacherous veteran Dragoon knight in his late thirties with a raspy, brooding baritone and cold, resentful British-inflected cadence."
+    }
+  },
+  "minister_noish": {
+    "display_name": "Minister Noish",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Iapetus",
+    "default_style": "wise, gentle, scholarly, dignified",
+    "aliases": [
+      "Noish",
+      "Minister Noish"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-GB",
+      "prompt": "A wise, gentle, dignified elderly royal minister in his sixties with a warm, measured Received Pronunciation baritone and scholarly poise."
+    }
+  },
+  "commander": {
+    "display_name": "Commander",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Fenrir",
+    "default_style": "harsh, barking, arrogant military",
+    "aliases": [
+      "Commander",
+      "Sandora Commander"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A harsh, arrogant Sandora field commander in his thirties with a loud, barking military baritone and impatient, ruthless delivery."
+    }
+  },
+  "tasman": {
+    "display_name": "Master Tasman",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Gacrux",
+    "default_style": "gruff, hearty, seasoned mentor",
+    "aliases": [
+      "Tasman",
+      "Master Tasman"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A stern, hearty veteran swordsmanship instructor in his fifties with a gruff, weathered baritone and encouraging drill-master cadence."
+    }
+  },
+  "plos": {
+    "display_name": "Plos",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Puck",
+    "default_style": "earnest, urgent, brave young villager",
+    "aliases": [
+      "Plos"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A brave, hot-headed young Seles village defender in his early twenties with an earnest, urgent General American tenor."
+    }
+  },
+  "martel": {
+    "display_name": "Martel",
+    "role": "named_npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Vindemiatrix",
+    "default_style": "gentle, wistful, warm, devoted",
+    "aliases": [
+      "Martel"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-US",
+      "prompt": "A devoted, warm-hearted traveling mother in her thirties with a gentle, wistful mezzo-soprano filled with quiet hope and gratitude."
+    }
+  },
+  "mrs_slambert": {
+    "display_name": "Mrs. Slambert",
+    "role": "named_npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Sulafat",
+    "default_style": "gracious, tender, maternal, dignified",
+    "aliases": [
+      "Mrs. Slambert",
+      "Lavitz's Mother",
+      "Lavitz's mother"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-GB",
+      "prompt": "A gracious, tender-hearted noble mother in her fifties with a soft, dignified British alto filled with maternal warmth and quiet grief."
+    }
+  },
+  "drake": {
+    "display_name": "Drake the Bandit",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Fenrir",
+    "default_style": "swaggering, gravelly, cocky bandit",
+    "aliases": [
+      "Drake",
+      "Drake the Bandit"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A swaggering, rough-edged mountain bandit leader in his thirties with a gravelly, cocky American baritone and mocking laugh."
+    }
+  },
+  "shirley": {
+    "display_name": "Shirley",
+    "role": "named_npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Autonoe",
+    "default_style": "serene, luminous, ethereal, compassionate",
+    "aliases": [
+      "Shirley"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-GB",
+      "prompt": "An ancient, serene, ethereal White Silver Dragoon spirit with a luminous, compassionate soprano and echoing, timeless grace."
+    }
+  },
+  "dabas": {
+    "display_name": "Dabas",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Enceladus",
+    "default_style": "enthusiastic, eccentric, lively merchant",
+    "aliases": [
+      "Dabas"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "An enthusiastic, eccentric, fast-talking traveling treasure merchant in his forties with a lively, booming baritone and gleeful curiosity."
+    }
+  },
+  "claire": {
+    "display_name": "Claire",
+    "role": "named_npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Callirrhoe",
+    "default_style": "spirited, warm, determined",
+    "aliases": [
+      "Claire"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-US",
+      "prompt": "A spirited, strong-willed young martial artist woman in her early twenties with a clear, warm, determined mezzo-soprano."
+    }
+  },
+  "king_zior": {
+    "display_name": "King Zior",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Orus",
+    "default_style": "jovial, stately, warm royal father",
+    "aliases": [
+      "Zior",
+      "King Zior"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-GB",
+      "prompt": "A jovial, benevolent, stately king in his fifties with a rich, warm, booming British baritone and affectionate fatherly cadence."
+    }
+  },
+  "princess_lisa": {
+    "display_name": "Princess Lisa",
+    "role": "named_npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Leda",
+    "default_style": "gentle, poised, compassionate princess",
+    "aliases": [
+      "Lisa",
+      "Princess Lisa"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-GB",
+      "prompt": "A gentle, observant, compassionate young royal princess in her late teens with a clear, refined British soprano."
+    }
+  },
+  "princess_emille": {
+    "display_name": "Princess Emille",
+    "role": "named_npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Aoede",
+    "default_style": "spirited, proud, expressive royal",
+    "aliases": [
+      "Emille",
+      "Princess Emille"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-GB",
+      "prompt": "A spirited, proud, warm-hearted royal princess in her early twenties with an expressive, cultured British mezzo-soprano."
+    }
+  },
+  "fester": {
+    "display_name": "Fester",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Iapetus",
+    "default_style": "earnest, polite, scholarly astronomer",
+    "aliases": [
+      "Fester"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-GB",
+      "prompt": "An earnest, nerdy, soft-spoken royal astronomer in his twenties with a polite, slightly bashful British tenor and scholarly enthusiasm."
+    }
+  },
+  "kaffi": {
+    "display_name": "Kaffi",
+    "role": "named_npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Zephyr",
+    "default_style": "bubbly, sweet, cheerful",
+    "aliases": [
+      "Kaffi"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-US",
+      "prompt": "A bubbly, sweet, attentive young castle maid in her late teens with a bright, cheerful soprano."
+    }
+  },
+  "lynn": {
+    "display_name": "Lynn",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Fenrir",
+    "default_style": "proud, stubborn, intense young swordsman",
+    "aliases": [
+      "Lynn"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A proud, stubborn, fiercely loyal young swordsman in his twenties with an earnest, intense General American tenor."
+    }
+  },
+  "kate": {
+    "display_name": "Kate",
+    "role": "named_npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Callirrhoe",
+    "default_style": "gentle, devoted, warm, earnest",
+    "aliases": [
+      "Kate"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-US",
+      "prompt": "A gentle, steadfast, deeply devoted young townswoman in her twenties with a warm, tender mezzo-soprano."
+    }
+  },
+  "gehrich": {
+    "display_name": "Gehrich",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Gacrux",
+    "default_style": "ruthless, arrogant, growling outlaw",
+    "aliases": [
+      "Gehrich"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A ruthless, arrogant, battle-hardened martial arts outlaw in his forties with a harsh, growling bass-baritone."
+    }
+  },
+  "mappi": {
+    "display_name": "Mappi",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Zubenelgenubi",
+    "default_style": "twitchy, sneering, nasal, scheming",
+    "aliases": [
+      "Mappi"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A twitchy, cackling, cowardly thief and assassin in his twenties with a nasal, high-pitched, scheming tenor."
+    }
+  },
+  "nello": {
+    "display_name": "Nello",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Puck",
+    "default_style": "passionate, idealistic, stubborn",
+    "aliases": [
+      "Nello"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A passionate, stubborn young desert botanist in his twenties with a bright, idealistic American tenor."
+    }
+  },
+  "libria": {
+    "display_name": "Libria",
+    "role": "named_npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Vindemiatrix",
+    "default_style": "graceful, composed, warm",
+    "aliases": [
+      "Libria"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-GB",
+      "prompt": "A graceful, devoted royal palace attendant in her thirties with a composed, warm British mezzo-soprano."
+    }
+  },
+  "kayla": {
+    "display_name": "Kayla",
+    "role": "named_npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Kore",
+    "default_style": "lively, friendly, sharp-tongued",
+    "aliases": [
+      "Kayla"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-US",
+      "prompt": "A lively, sharp-tongued young tavern girl in her early twenties with an energetic, friendly American mezzo-soprano."
+    }
+  },
+  "phantom_captain": {
+    "display_name": "Captain (Queen Fury / Phantom Ship)",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Charon",
+    "default_style": "weathered, booming, maritime authority",
+    "aliases": [
+      "Captain",
+      "Ghost Captain"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-GB",
+      "prompt": "A weathered, booming, seasoned ship captain in his fifties with a resonant maritime British baritone, capable of both hearty command and ghostly sorrow."
+    }
+  },
+  "queen_theresa": {
+    "display_name": "Queen Theresa",
+    "role": "named_npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Sulafat",
+    "default_style": "regal, serene, dignified, sorrowful",
+    "aliases": [
+      "Theresa",
+      "Queen Theresa"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-GB",
+      "prompt": "A serene, regal, sorrowful queen in her forties with a rich, commanding, dignified British contralto."
+    }
+  },
+  "wink": {
+    "display_name": "Wink",
+    "role": "named_npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Leda",
+    "default_style": "gentle, earnest, compassionate",
+    "aliases": [
+      "Wink",
+      "Third Sacred Sister Wink"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-US",
+      "prompt": "A gentle, earnest, brave young Sacred Sister in her early twenties with a soft, compassionate soprano."
+    }
+  },
+  "luanna": {
+    "display_name": "Luanna",
+    "role": "named_npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Autonoe",
+    "default_style": "calm, soothing, mystical, prophetic",
+    "aliases": [
+      "Luanna",
+      "Second Sacred Sister Luanna"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-GB",
+      "prompt": "A calm, mystical, blind Sacred Sister in her thirties with a warm, soothing, prophetic alto."
+    }
+  },
+  "setie": {
+    "display_name": "Setie",
+    "role": "named_npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Callirrhoe",
+    "default_style": "dutiful, poised, steady",
+    "aliases": [
+      "Setie",
+      "Fourth Sacred Sister Setie"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-US",
+      "prompt": "A dutiful, poised Sacred Sister in her twenties with a clear, steady mezzo-soprano."
+    }
+  },
+  "bardel": {
+    "display_name": "Younger Bardel",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Algenib",
+    "default_style": "cold, proud, haughty Wingly",
+    "aliases": [
+      "Bardel",
+      "Younger Bardel"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-GB",
+      "prompt": "A cold, proud, traditionalist young Wingly leader in his twenties with a sharp, aristocratic British tenor-baritone."
+    }
+  },
+  "elder_bardel": {
+    "display_name": "Elder Bardel",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Orus",
+    "default_style": "stern, pompous, disdainful Wingly",
+    "aliases": [
+      "Elder Bardel"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-GB",
+      "prompt": "A stern, pompous senior Wingly traditionalist in his forties with a resonant, disdainful aristocratic British baritone."
+    }
+  },
+  "savan": {
+    "display_name": "Savan",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Zubenelgenubi",
+    "default_style": "eccentric, animated, scholarly sage",
+    "aliases": [
+      "Savan",
+      "Savant"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-GB",
+      "prompt": "An ancient, eccentric, endlessly curious Wingly researcher in his sixties with a crisp, animated, scholarly British tenor."
+    }
+  },
+  "puler": {
+    "display_name": "Puler",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Puck",
+    "default_style": "lively, talkative, cheerful",
+    "aliases": [
+      "Puler"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A lively, talkative fantasy city host and local guide in his thirties with a cheerful, quick-paced General American tenor."
+    }
+  },
+  "pete": {
+    "display_name": "Pete",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Iapetus",
+    "default_style": "friendly, candid, grounded",
+    "aliases": [
+      "Pete"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A friendly, sturdy young townsman and local regular in his twenties with a candid, grounded General American baritone."
+    }
+  },
+  "sanator": {
+    "display_name": "Sanator",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Charon",
+    "default_style": "dignified, formal, civic authority",
+    "aliases": [
+      "Sanator"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-GB",
+      "prompt": "A dignified, formal fantasy town councilor and civic leader in his fifties with a resonant British baritone."
+    }
+  },
+  "librarian_ute": {
+    "display_name": "Librarian Ute",
+    "role": "named_npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Vindemiatrix",
+    "default_style": "knowledgeable, precise, scholarly",
+    "aliases": [
+      "Librarian Ute",
+      "Ute"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-GB",
+      "prompt": "A knowledgeable, soft-spoken, precise Crystal Palace scholar and librarian in her thirties with a clear, articulate British mezzo-soprano."
+    }
+  },
+  "kaiser": {
+    "display_name": "Kaiser",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Fenrir",
+    "default_style": "proud, bold, veteran fighter",
+    "aliases": [
+      "Kaiser"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A proud, seasoned veteran swordsman and tournament competitor in his thirties with a firm, bold General American baritone."
+    }
+  },
+  "isha": {
+    "display_name": "Isha",
+    "role": "named_npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Zephyr",
+    "default_style": "brave, earnest, tearful young sister",
+    "aliases": [
+      "Isha"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-US",
+      "prompt": "A young adult female voice actor performing a brave, earnest little Seles village sister with a bright, delicate, tearful youthful soprano."
+    }
+  },
+  "lowe": {
+    "display_name": "Lowe",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Puck",
+    "default_style": "scared, energetic, sincere young brother",
+    "aliases": [
+      "Lowe"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A young adult voice actor performing a scared, energetic little Seles village brother with a bright, sincere youthful American voice."
+    }
+  },
+  "lulu": {
+    "display_name": "Lulu",
+    "role": "named_npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Zephyr",
+    "default_style": "sweet, bright, affectionate youth",
+    "aliases": [
+      "Lulu",
+      "Lil"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-US",
+      "prompt": "A young adult female voice actor performing a sweet, bright, affectionate young girl with a cheerful soprano."
+    }
+  },
+  "knight_harris": {
+    "display_name": "Resident Knight Harris",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Orus",
+    "default_style": "loyal, upright, steady knight",
+    "aliases": [
+      "Resident Knight Harris",
+      "Harris"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-GB",
+      "prompt": "A loyal, sturdy Basil knight stationed on frontier duty in his thirties with a warm, upright British-inflected baritone."
+    }
+  },
+  "father_faza": {
+    "display_name": "Father Faza",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Charon",
+    "default_style": "gentle, solemn, comforting",
+    "aliases": [
+      "Father Faza",
+      "Faza"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-GB",
+      "prompt": "A gentle, solemn village father and clergyman in his fifties with a warm, comforting British baritone."
+    }
+  },
+  "teo": {
+    "display_name": "Teo",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Puck",
+    "default_style": "energetic, curious, spirited youth",
+    "aliases": [
+      "Teo"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A young adult voice actor performing an energetic, curious Furni town boy with a bright, spirited American voice."
+    }
+  },
+  "caron": {
+    "display_name": "Caron",
+    "role": "named_npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Leda",
+    "default_style": "poised, serene, compassionate",
+    "aliases": [
+      "Caron"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-GB",
+      "prompt": "A poised, compassionate Wingly woman in her thirties with a clear, serene British mezzo-soprano."
+    }
+  },
+  "midwife_gilda": {
+    "display_name": "Midwife Gilda",
+    "role": "named_npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Sulafat",
+    "default_style": "brisk, warm, reassuring",
+    "aliases": [
+      "Midwife Gilda",
+      "Gilda"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-US",
+      "prompt": "A brisk, warm-hearted, experienced village midwife in her fifties with a sturdy, reassuring American alto."
+    }
+  },
+  "ghost_nanny": {
+    "display_name": "Ghost Nanny",
+    "role": "named_npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Autonoe",
+    "default_style": "wistful, haunting, gentle ghost",
+    "aliases": [
+      "Ghost Nanny"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-GB",
+      "prompt": "A wistful, gentle, haunting spectral caretaker woman in her forties with a soft, echoing British alto."
+    }
+  },
+  "bishop_dille": {
+    "display_name": "Bishop Dille",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Charon",
+    "default_style": "solemn, ceremonial, stately",
+    "aliases": [
+      "Bishop Dille",
+      "Dille"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-GB",
+      "prompt": "A solemn, stately elderly bishop in his sixties with a deep, ceremonial British baritone."
+    }
+  },
+  "indora": {
+    "display_name": "Indora",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Charon",
+    "default_style": "mighty, proud, deep ancient giant",
+    "aliases": [
+      "Indora"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A mighty, ancient Giganto chieftain with a deep, rumbling, proud bass voice."
+    }
+  },
+  "ginger": {
+    "display_name": "Ginger",
+    "role": "named_npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Callirrhoe",
+    "default_style": "cheerful, spirited, friendly",
+    "aliases": [
+      "Ginger"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-US",
+      "prompt": "A cheerful, spirited young townswoman in her twenties with a bright, friendly American soprano."
+    }
+  },
+  "miata": {
+    "display_name": "Miata",
+    "role": "named_npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Leda",
+    "default_style": "gentle, warm, earnest",
+    "aliases": [
+      "Miata"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-US",
+      "prompt": "A gentle, earnest young woman in her twenties with a soft, warm General American soprano."
+    }
+  },
+  "buckle": {
+    "display_name": "Buckle",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Gacrux",
+    "default_style": "gruff, tough, rough-edged",
+    "aliases": [
+      "Buckle"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A gruff, tough-talking mercenary and town brawler in his thirties with a rough American baritone."
+    }
+  },
+  "ruff": {
+    "display_name": "Ruff",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Fenrir",
+    "default_style": "brash, cocky, raspy",
+    "aliases": [
+      "Ruff"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A brash, cocky street tough and ruffian in his twenties with a raspy, swaggering American tenor-baritone."
+    }
+  },
+  "spino": {
+    "display_name": "Spino",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Puck",
+    "default_style": "quirky, excitable, animated",
+    "aliases": [
+      "Spino"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A quirky, excitable local character in his thirties with a lively, animated American tenor."
+    }
+  },
+  "bulgus": {
+    "display_name": "Bulgus",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Gacrux",
+    "default_style": "loud, blustering, booming",
+    "aliases": [
+      "Bulgus"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A loud, hefty, blustering townsman in his forties with a booming, gruff bass-baritone."
+    }
+  },
+  "drippy": {
+    "display_name": "Drippy",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Zubenelgenubi",
+    "default_style": "nervous, timid, hesitant",
+    "aliases": [
+      "Drippy"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A nervous, timid, whiny townsman in his twenties with a reedy, hesitant tenor."
+    }
+  },
+  "dran": {
+    "display_name": "Dran",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Umbriel",
+    "default_style": "sturdy, steady, straightforward",
+    "aliases": [
+      "Dran"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A sturdy, reliable townsman in his thirties with a clear, steady General American baritone."
+    }
+  },
+  "magi_researcher": {
+    "display_name": "Magi the Magic Researcher",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Algenib",
+    "default_style": "enthusiastic, eccentric scholar",
+    "aliases": [
+      "Magi the Magic Researcher",
+      "Magi"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-GB",
+      "prompt": "An enthusiastic, slightly eccentric royal magic researcher in his forties with a crisp, articulate British tenor."
+    }
+  },
+  "guaraha": {
+    "display_name": "Guaraha",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Iapetus",
+    "default_style": "quiet, earnest, gentle, conflicted",
+    "aliases": [
+      "Guaraha"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A quiet, earnest, conflicted young Wingly in his twenties with a gentle, melodic tenor."
+    }
+  },
+  "blano": {
+    "display_name": "Ancestor Blano",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Charon",
+    "default_style": "ancient, solemn, resonant elder",
+    "aliases": [
+      "Blano",
+      "Ancestor Blano"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-GB",
+      "prompt": "An ancient, solemn Wingly elder in his seventies with a deep, resonant, echoing aristocratic baritone."
+    }
+  },
+  "charle_frahma": {
+    "display_name": "Charle Frahma",
+    "role": "named_npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Erinome",
+    "default_style": "ageless, crystalline, wise, tragic authority",
+    "aliases": [
+      "Charle",
+      "Charle Frahma"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-GB",
+      "prompt": "An ageless, brilliant, tragic Wingly matriarch and sister of Melbu Frahma with a clear, crystalline, deeply composed British contralto."
+    }
+  },
+  "faust": {
+    "display_name": "Magician Faust",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Orus",
+    "default_style": "ancient, booming, cold arcane menace",
+    "aliases": [
+      "Faust",
+      "Magician Faust"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-GB",
+      "prompt": "An ancient, terrifyingly powerful Wingly archmage with a cold, booming, theatrical British bass-baritone dripping with arcane malice."
+    }
+  },
+  "utep": {
+    "display_name": "Utep",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Gacrux",
+    "default_style": "jovial, warm, eccentric elder",
+    "aliases": [
+      "Utep"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A jovial, eccentric elderly mountain hermit and caretaker in his sixties with a warm, slightly raspy baritone."
+    }
+  },
+  "popo": {
+    "display_name": "Popo",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Puck",
+    "default_style": "brave, lively, eager youth",
+    "aliases": [
+      "Popo"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A young adult voice actor performing a brave, lively young village boy with a bright, eager American voice."
+    }
+  },
+  "belzac": {
+    "display_name": "Belzac",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Charon",
+    "default_style": "booming, noble, fierce protective giant",
+    "aliases": [
+      "Belzac"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A towering, heroic ancient Golden Dragoon giant with a deep, booming, noble bass voice full of fierce protective warmth."
+    }
+  },
+  "kanzas": {
+    "display_name": "Kanzas",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Fenrir",
+    "default_style": "fierce, intense, gravelly warrior",
+    "aliases": [
+      "Kanzas"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A fierce, battle-hungry ancient Violet Dragoon warrior with an intense, gravelly, thunderous baritone."
+    }
+  },
+  "damia": {
+    "display_name": "Damia",
+    "role": "named_npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Autonoe",
+    "default_style": "youthful, crystalline, gentle, wistful",
+    "aliases": [
+      "Damia"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-US",
+      "prompt": "A youthful, gentle, shy ancient Blue Sea Dragoon half-mermaid with a soft, crystalline, melancholic soprano."
+    }
+  },
+  "syuveil": {
+    "display_name": "Syuveil",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Algenib",
+    "default_style": "cool, philosophical, dignified",
+    "aliases": [
+      "Syuveil"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-GB",
+      "prompt": "A cool, philosophical, dignified ancient Jade Dragoon warrior with a smooth, scholarly British baritone."
+    }
+  },
+  "coolon": {
+    "display_name": "Coolon",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Enceladus",
+    "default_style": "majestic, ancient, serene, resonant",
+    "aliases": [
+      "Coolon"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-GB",
+      "prompt": "A majestic, ancient winged guardian creature with a deep, serene, resonant baritone."
+    }
+  },
+  "narrator": {
+    "display_name": "Narrator",
+    "role": "named_npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Iapetus",
+    "default_style": "epic fantasy narration, warm, measured",
+    "aliases": [
+      "Narrator",
+      "Voice",
+      "System"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-GB",
+      "prompt": "A classic epic fantasy JRPG narrator in his forties with a warm, resonant, literary Mid-Atlantic baritone and understated gravitas."
+    }
+  },
+  "npc_m_villager_1": {
+    "display_name": "Townsman (Warm)",
+    "role": "npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Iapetus",
+    "default_style": "friendly, grounded, conversational",
+    "aliases": [
+      "Townsman",
+      "Man",
+      "Farmer",
+      "Husband",
+      "Father"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A 35-year-old male fantasy townsman speaking clear American English with a warm, natural, grounded mid-range baritone voice. Steady, sincere conversational delivery with clear American articulation."
+    }
+  },
+  "npc_m_villager_2": {
+    "display_name": "Young Townsman (Lively)",
+    "role": "npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Puck",
+    "default_style": "energetic, curious, lively",
+    "aliases": [
+      "Young Man",
+      "Youth",
+      "Son"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "An energetic, curious young fantasy townsman in his early twenties with a bright, clear General American tenor."
+    }
+  },
+  "npc_m_villager_3": {
+    "display_name": "Working Man (Gruff)",
+    "role": "npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Gacrux",
+    "default_style": "gruff, blunt, weathered",
+    "aliases": [
+      "Blacksmith",
+      "Miner",
+      "Worker",
+      "Laborer",
+      "Bartender"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A weathered, blunt fantasy blacksmith or laborer in his forties with a rough, gravelly American baritone."
+    }
+  },
+  "npc_m_boy": {
+    "display_name": "Village Boy",
+    "role": "npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Puck",
+    "default_style": "eager, youthful, bright-eyed",
+    "aliases": [
+      "Boy",
+      "Little Boy",
+      "Kid"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A young adult voice actor performing an enthusiastic, bright-eyed fantasy village boy with a lively, youthful cadence."
+    }
+  },
+  "npc_m_elder_1": {
+    "display_name": "Village Elder (Wise)",
+    "role": "npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Charon",
+    "default_style": "wise, weathered, storytelling",
+    "aliases": [
+      "Old Man",
+      "Elder",
+      "Grandpa",
+      "Grandfather",
+      "Chief",
+      "Mayor"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-GB",
+      "prompt": "A gentle, weathered elderly fantasy storyteller in his seventies with a warm, raspy British-inflected baritone."
+    }
+  },
+  "npc_m_elder_2": {
+    "display_name": "Old Man (Cantankerous)",
+    "role": "npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Zubenelgenubi",
+    "default_style": "cranky, gravelly, outspoken elder",
+    "aliases": [
+      "Grumpy Old Man",
+      "Hermit"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A cranky, colorful elderly fantasy townsman in his late sixties with a dry, gravelly, outspoken American tenor-baritone."
+    }
+  },
+  "npc_m_knight_1": {
+    "display_name": "Basil Knight / Guard",
+    "role": "npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Orus",
+    "default_style": "honorable, firm, disciplined knight",
+    "aliases": [
+      "Knight",
+      "Basil Knight",
+      "Royal Guard",
+      "Gatekeeper"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-GB",
+      "prompt": "A disciplined, honorable royal knight in his thirties with a firm, upright British-inflected baritone."
+    }
+  },
+  "npc_m_soldier_2": {
+    "display_name": "Imperial Soldier / Warden",
+    "role": "npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Fenrir",
+    "default_style": "stern, clipped, military guard",
+    "aliases": [
+      "Soldier",
+      "Guard",
+      "Sandora Soldier",
+      "Warden",
+      "Sentry",
+      "Prisoner"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A 35-year-old male fantasy foot soldier with a deeper, slightly gravelly low-baritone voice and a General American accent. Steady, stern, rough-edged delivery with grounded military cadence."
+    }
+  },
+  "npc_m_merchant": {
+    "display_name": "Merchant / Innkeeper (Male)",
+    "role": "npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Enceladus",
+    "default_style": "hearty, welcoming, jovial merchant",
+    "aliases": [
+      "Merchant",
+      "Shopkeeper",
+      "Innkeeper",
+      "Weapon Shop",
+      "Item Shop",
+      "Peddler",
+      "Master"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A hearty, welcoming fantasy shopkeeper and innkeeper in his forties with a jovial, persuasive American baritone."
+    }
+  },
+  "npc_m_noble": {
+    "display_name": "Nobleman / Scholar",
+    "role": "npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Algenib",
+    "default_style": "cultured, formal, articulate noble",
+    "aliases": [
+      "Noble",
+      "Nobleman",
+      "Scholar",
+      "Minister",
+      "Doctor",
+      "Priest",
+      "Monk",
+      "Official"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-GB",
+      "prompt": "A cultured, articulate fantasy nobleman and court official in his forties with a crisp Received Pronunciation tenor-baritone."
+    }
+  },
+  "npc_m_sailor": {
+    "display_name": "Sailor / Bandit",
+    "role": "npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Umbriel",
+    "default_style": "rugged, hearty, rough-edged",
+    "aliases": [
+      "Sailor",
+      "Crew",
+      "Crewman",
+      "Pirate",
+      "Bandit",
+      "Thief",
+      "Hunter"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A rugged, boisterous fantasy sailor and adventurer in his thirties with a rough, hearty, weathered baritone."
+    }
+  },
+  "npc_m_wingly": {
+    "display_name": "Wingly Man",
+    "role": "npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Rasalgethi",
+    "default_style": "poised, aloof, ethereal Wingly",
+    "aliases": [
+      "Wingly",
+      "Wingly Man",
+      "Male Wingly"
+    ],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-GB",
+      "prompt": "A poised, aloof, ethereal male Wingly in his late twenties with a smooth, crisp, refined British tenor."
+    }
+  },
+  "npc_f_villager_1": {
+    "display_name": "Townswoman (Warm)",
+    "role": "npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Vindemiatrix",
+    "default_style": "kind, warm, conversational",
+    "aliases": [
+      "Woman",
+      "Townswoman",
+      "Wife",
+      "Mother",
+      "Housewife"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-US",
+      "prompt": "A kind, grounded fantasy village woman in her thirties with a warm, clear General American mezzo-soprano."
+    }
+  },
+  "npc_f_villager_2": {
+    "display_name": "Young Woman (Spirited)",
+    "role": "npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Callirrhoe",
+    "default_style": "bright, lively, expressive",
+    "aliases": [
+      "Young Woman",
+      "Maiden",
+      "Daughter",
+      "Sister"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-US",
+      "prompt": "A bright, expressive young fantasy townswoman in her early twenties with a lively, friendly General American soprano."
+    }
+  },
+  "npc_f_villager_3": {
+    "display_name": "Working Woman (Earthy)",
+    "role": "npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Kore",
+    "default_style": "candid, sturdy, earthy",
+    "aliases": [
+      "Waitress",
+      "Barmaid",
+      "Cook"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-US",
+      "prompt": "A candid, sturdy fantasy tavern keeper or village worker in her forties with a warm, earthy American alto."
+    }
+  },
+  "npc_f_girl": {
+    "display_name": "Village Girl",
+    "role": "npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Zephyr",
+    "default_style": "cheerful, curious, bright youth",
+    "aliases": [
+      "Girl",
+      "Little Girl"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-US",
+      "prompt": "A young adult female voice actor performing a cheerful, curious fantasy village girl with a bright, sweet soprano."
+    }
+  },
+  "npc_f_elder_1": {
+    "display_name": "Elder Woman (Kind)",
+    "role": "npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Sulafat",
+    "default_style": "warm, gentle, comforting elder",
+    "aliases": [
+      "Old Woman",
+      "Grandma",
+      "Grandmother",
+      "Elder Woman"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-GB",
+      "prompt": "A warm, gentle elderly fantasy grandmother in her seventies with a soft, weathered British alto and comforting cadence."
+    }
+  },
+  "npc_f_elder_2": {
+    "display_name": "Elder Woman (Sharp)",
+    "role": "npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Erinome",
+    "default_style": "stern, sharp, no-nonsense elder",
+    "aliases": [
+      "Strict Woman",
+      "Matron"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-GB",
+      "prompt": "A stern, sharp-tongued elderly fantasy matriarch in her sixties with a dry, crisp British contralto."
+    }
+  },
+  "npc_f_merchant": {
+    "display_name": "Shopkeeper / Innkeeper (Female)",
+    "role": "npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Aoede",
+    "default_style": "cheerful, welcoming, polite",
+    "aliases": [
+      "Clerk",
+      "Nurse",
+      "Clinic",
+      "Innkeeper Woman",
+      "Maid",
+      "Attendant"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-US",
+      "prompt": "A cheerful, welcoming fantasy female shopkeeper, clinic nurse, or innkeeper in her thirties with a pleasant, lively mezzo-soprano."
+    }
+  },
+  "npc_f_noble": {
+    "display_name": "Noblewoman / Sacred Sister",
+    "role": "npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Leda",
+    "default_style": "graceful, poised, dignified",
+    "aliases": [
+      "Lady",
+      "Noblewoman",
+      "Sacred Sister",
+      "Princess",
+      "Queen",
+      "Nun"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-GB",
+      "prompt": "A graceful, dignified fantasy court lady and Sacred Sister in her twenties with a poised Received Pronunciation soprano."
+    }
+  },
+  "npc_f_soldier": {
+    "display_name": "Female Guard / Warrior",
+    "role": "npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Despina",
+    "default_style": "confident, crisp, assertive",
+    "aliases": [
+      "Female Guard",
+      "Female Knight",
+      "Amazon"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-US",
+      "prompt": "A confident, disciplined fantasy female guard or warrior in her twenties with a crisp, assertive mezzo-soprano."
+    }
+  },
+  "npc_f_wingly": {
+    "display_name": "Wingly Woman",
+    "role": "npc",
+    "gender": "FEMALE",
+    "prebuilt_voice": "Autonoe",
+    "default_style": "ethereal, serene, poised Wingly",
+    "aliases": [
+      "Wingly Woman",
+      "Female Wingly"
+    ],
+    "design": {
+      "gender": "FEMALE",
+      "language_code": "en-GB",
+      "prompt": "An ethereal, serene, crystalline female Wingly in her twenties with a delicate, poised British soprano."
+    }
+  },
+  "npc_m_soldier_1": {
+    "display_name": "Imperial Soldier (Lead)",
+    "role": "npc",
+    "gender": "MALE",
+    "prebuilt_voice": "Orus",
+    "default_style": "firm, authoritative military delivery",
+    "aliases": [],
+    "design": {
+      "gender": "MALE",
+      "language_code": "en-US",
+      "prompt": "A 30-year-old male fantasy imperial soldier with a crisp, firm mid-range baritone voice and a General American accent. Steady, authoritative, blunt military delivery with clear articulation."
+    }
+  }
+}

@@ -1,0 +1,7 @@
+lod_ai_voice.name=Legend of Dragoon AI Voice Mod
+lod_ai_voice.description=AI voice acting mod powered by Gemini Voice Director and Gemini 3.8 TTS with character casting and gendered NPC voices.
+lod_ai_voice.config.voice_enabled.label=AI Voice Acting
+lod_ai_voice.config.voice_volume.label=Voice Volume
+lod_ai_voice.config.bgm_ducking.label=Voice BGM Ducking
+lod_ai_voice.config.loudness_normalize.label=Voice Loudness Normalization
+lod_ai_voice.input.replay_voice.label=Replay Voice Line

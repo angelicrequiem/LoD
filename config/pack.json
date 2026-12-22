@@ -1,0 +1,48 @@
+{
+  "game": "The Legend of Dragoon (Severed Chains)",
+  "severed_chains_dir": "C:\\Recomp Library\\severed-chains",
+  "install_dir": "C:\\Recomp Library\\severed-chains\\mods\\lod_ai_voice\\voices",
+  "mod_jar_path": "C:\\Recomp Library\\severed-chains\\mods\\lod_ai_voice.jar",
+  "tts": {
+    "model": "gemini-3.8-flash-tts",
+    "fast_model": "gemini-3.8-flash-lite-tts",
+    "mp3_bitrate": 128,
+    "max_retries": 4
+  },
+  "director": {
+    "model": "gemini-4-hydrogen",
+    "batch_size": 35
+  },
+  "slices": {
+    "opening_slice": {
+      "description": "Opening sequence: Feyrbrand Forest Intro (SM57), Forest, Seles, Hellena Prison I, Prairie, and Limestone Cave",
+      "submap_ids": [57, 1, 2, 3, 4, 5, 6],
+      "include_battle": false
+    },
+    "disc1": {
+      "description": "Chapter 1: Serdian War (Disc 1 submaps + battle dialogue)",
+      "drgn_discs": [1],
+      "include_battle": true
+    },
+    "disc2": {
+      "description": "Chapter 2: Platinum Shadow (Disc 2 submaps)",
+      "drgn_discs": [2],
+      "include_battle": false
+    },
+    "disc3": {
+      "description": "Chapter 3: Fate and Soul (Disc 3 submaps)",
+      "drgn_discs": [3],
+      "include_battle": false
+    },
+    "disc4": {
+      "description": "Chapter 4: Moon and Fate (Disc 4 submaps)",
+      "drgn_discs": [4],
+      "include_battle": false
+    },
+    "full_game": {
+      "description": "Complete 4-disc Legend of Dragoon script (all submaps + battle dialogue)",
+      "drgn_discs": [1, 2, 3, 4],
+      "include_battle": true
+    }
+  }
+}
