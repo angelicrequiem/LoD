@@ -18,9 +18,9 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-from mod.build_mod import build_mod
+from mod.build_mod import build_mod, read_version
 
-MOD_VERSION = "1.0.0"
+MOD_VERSION = read_version()
 VOICE_ARCHIVE_NAME = "lod_ai_voice_voices_full.zip"
 JAR_NAME = "lod_ai_voice.jar"
 

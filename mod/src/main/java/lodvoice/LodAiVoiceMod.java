@@ -53,10 +53,23 @@ import static legend.core.GameEngine.CONFIG;
 @EventListener
 public final class LodAiVoiceMod {
   public static final String MOD_ID = "lod_ai_voice";
-  public static final String MOD_VERSION = "1.0.0";
+  public static final String MOD_VERSION = readModVersion();
   private static final String GITHUB_LATEST_API = "https://api.github.com/repos/angelicrequiem/LoD/releases/latest";
   private static final Pattern TAG_NAME_PATTERN = Pattern.compile("\"tag_name\"\\s*:\\s*\"([^\"]+)\"");
   private static final Logger LOGGER = LogManager.getFormatterLogger(LodAiVoiceMod.class);
+
+  private static String readModVersion() {
+    try(final InputStream in = LodAiVoiceMod.class.getResourceAsStream("/lod_ai_voice/version.txt")) {
+      if(in != null) {
+        final String v = new String(in.readAllBytes(), StandardCharsets.UTF_8).trim();
+        if(!v.isEmpty()) {
+          return v;
+        }
+      }
+    } catch(final Throwable ignored) {
+    }
+    return "1.1.0";
+  }
 
   private static final Registrar<ConfigEntry<?>, ConfigRegistryEvent> CONFIG_REGISTRAR =
     new Registrar<>(GameEngine.REGISTRIES.config, MOD_ID);

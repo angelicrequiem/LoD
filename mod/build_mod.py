@@ -17,6 +17,15 @@ CLASSES_DIR = PROJECT_ROOT / "build" / "mod_classes"
 OUT_JAR = PROJECT_ROOT / "build" / "lod_ai_voice.jar"
 
 
+def read_version() -> str:
+    vf = PROJECT_ROOT / "VERSION"
+    if vf.is_file():
+        v = vf.read_text(encoding="utf-8").strip()
+        if v:
+            return v
+    return "1.0.0"
+
+
 def build_mod(install: bool = True) -> Path:
     pack_cfg = json.loads((PROJECT_ROOT / "config" / "pack.json").read_text(encoding="utf-8"))
     sc_dir = Path(pack_cfg["severed_chains_dir"])
@@ -69,9 +78,14 @@ def build_mod(install: bool = True) -> Path:
                 dst.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy2(res, dst)
 
+    version = read_version()
+    ver_out = CLASSES_DIR / "lod_ai_voice" / "version.txt"
+    ver_out.parent.mkdir(parents=True, exist_ok=True)
+    ver_out.write_text(version + "\n", encoding="utf-8")
+
     OUT_JAR.parent.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(OUT_JAR, "w", compression=zipfile.ZIP_DEFLATED) as zf:
-        manifest = "Manifest-Version: 1.0\nImplementation-Title: Legend of Dragoon AI Voice Mod\nImplementation-Version: 1.0.0\n"
+        manifest = f"Manifest-Version: 1.0\nImplementation-Title: Legend of Dragoon AI Voice Mod\nImplementation-Version: {version}\n"
         zf.writestr("META-INF/MANIFEST.MF", manifest)
         for item in sorted(CLASSES_DIR.rglob("*")):
             if item.is_file():

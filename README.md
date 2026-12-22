@@ -31,7 +31,17 @@ Turnkey AI voice acting pipeline and native **Severed Chains 3.0.0** Java mod fo
 2. Copy `.env.example` to `.env` and add your `GEMINI_API_KEY`.
 3. Update `severed_chains_dir` and `install_dir` in `config/pack.json` if your Severed Chains installation is not at `C:\Recomp Library\severed-chains`.
 
-## Custom Installer & Auto-Updater
+## Legend of Dragoon: Reborn — Unified Launcher & Full-Game Installer
+
+Modeled after the Tales of Destiny Reborn launcher, `launcher/` provides a single branded app (`LoD-Reborn-Launcher.exe` or `launcher\Run LoD Reborn.cmd`) that handles:
+
+- **Play / Overview dashboard:** Live status for the Severed Chains engine, all 4 game discs, AI Voice Mod, and GitHub update check.
+- **Setup & 4 Discs:** Auto-detects or downloads the latest **Severed Chains** release, and lets players select and copy their own legal **Disc 1–4** `.bin/.cue` or `.iso` images into `isos\`.
+- **Mods & Voice Pack:** Installs the bundled `lod_ai_voice.jar` and downloads/extracts `lod_ai_voice_voices_full.zip` (~585 MB, 8,700 MP3s) with a live progress bar (MB, MB/s, ETA), SHA-256 checksum verification, zip-slip protection, and Cancel support.
+- **Tools & Settings:** Desktop shortcut creator, folder shortcuts, `LOD_VOICE_LOG=1` debug toggle, **Check for Updates on Launch**, and clean mod uninstall (preserving player saves and discs).
+- **Single source of truth versioning:** `VERSION` is shared by the launcher, release packager, and Java mod (`lod_ai_voice/version.txt`).
+
+## Custom Installer & Auto-Updater (Standalone Mod Installer)
 
 A dark-themed GUI installer is included in `installer/`:
 
