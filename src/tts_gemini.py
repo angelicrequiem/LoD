@@ -371,3 +371,21 @@ def line_cache_signature(text: str, style: str, voice_id: str, model: str, bitra
             "bitrate": bitrate,
         }
     )
+
+
+PRONUNCIATION_MAP: list[tuple[re.Pattern[str], str]] = [
+    (re.compile(r"\bShana\b"), "Shawna"),
+    (re.compile(r"\bSHANA\b"), "SHAWNA"),
+    (re.compile(r"\bshana\b"), "shawna"),
+    (re.compile(r"\bDoel\b"), "Dole"),
+    (re.compile(r"\bDOEL\b"), "DOLE"),
+    (re.compile(r"\bdoel\b"), "dole"),
+]
+
+
+def apply_pronunciations(text: str) -> str:
+    """Apply phonetic spellings strictly for TTS synthesis (display text & index hashes stay untouched)."""
+    out = text
+    for pat, rep in PRONUNCIATION_MAP:
+        out = pat.sub(rep, out)
+    return out

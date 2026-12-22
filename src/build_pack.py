@@ -25,7 +25,7 @@ except ImportError:
 
 from src.cast_director import direct_manifest
 from src.lod_spec import extract_manifest, fnv1a64_hex
-from src.tts_gemini import GeminiVoiceEngine, check_mp3_header, line_cache_signature
+from src.tts_gemini import GeminiVoiceEngine, apply_pronunciations, check_mp3_header, line_cache_signature
 
 
 def load_configs() -> tuple[dict[str, Any], dict[str, Any]]:
@@ -357,7 +357,7 @@ def cmd_generate(args: argparse.Namespace) -> int:
         cid = e["cast_id"] if e["cast_id"] in voice_ids else _fallback_cid(e)
         vid = voice_ids[cid]
         style = _effective_style(e, cid)
-        tts_text = str(e.get("tts_text") or e["text"])
+        tts_text = apply_pronunciations(str(e.get("tts_text") or e["text"]))
         sig = line_cache_signature(tts_text, style, vid, model, bitrate)
         out_mp3 = voices_root / e["rel_mp3"]
         if not args.force and line_cache.get(e["canonical_id"]) == sig and check_mp3_header(out_mp3):

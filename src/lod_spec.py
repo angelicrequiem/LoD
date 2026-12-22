@@ -407,11 +407,12 @@ def decode_lod_pages(
 
 
 def _read_inline_string_table(ops: tuple[int, ...], tbl_word: int) -> list[int]:
-    """Read the strictly increasing string offset table at ops[tbl_word].
+    """Read the string offset table at ops[tbl_word].
 
     Legend of Dragoon stores per-object string tables as an array of relative word
-    offsets starting at tbl_word, immediately followed by parallel metadata arrays
-    (whose first offset is smaller than the previous string offset).
+    offsets starting at tbl_word (each >= `first` — NOT always strictly increasing when
+    dialogue entries were inserted or reordered!), immediately followed by a parallel
+    metadata array (whose offsets are < `first`).
     """
     n_words = len(ops)
     if tbl_word < 0 or tbl_word >= n_words:
@@ -421,14 +422,13 @@ def _read_inline_string_table(ops: tuple[int, ...], tbl_word: int) -> list[int]:
         return []
 
     targets: list[int] = []
-    prev_off = -1
     max_entries = min(first, n_words - tbl_word, 2048)
     for k in range(max_entries):
         off = ops[tbl_word + k]
-        if off <= prev_off or off >= n_words - tbl_word:
+        # Parallel metadata array begins with an offset pointing into the table header (< first)
+        if off < first or off >= n_words - tbl_word:
             break
         targets.append(tbl_word + off)
-        prev_off = off
     return targets
 
 

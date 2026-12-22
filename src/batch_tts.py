@@ -19,6 +19,7 @@ import base64
 import io
 import json
 import os
+import re
 import shutil
 import sys
 import time
@@ -42,6 +43,7 @@ except ImportError:
 from src.build_pack import write_voice_index
 from src.tts_gemini import (
     GeminiVoiceEngine,
+    apply_pronunciations,
     check_mp3_header,
     line_cache_signature,
     wav_bytes_to_mp3,
@@ -266,9 +268,8 @@ def _effective_style(e: dict[str, Any], cid: str, cast_cfg: dict[str, Any], voic
 
 
 def _effective_tts_text(e: dict[str, Any], use_context: bool = True) -> str:
-    if use_context and e.get("tts_text"):
-        return str(e["tts_text"])
-    return str(e["text"])
+    raw = str(e["tts_text"]) if (use_context and e.get("tts_text")) else str(e["text"])
+    return apply_pronunciations(raw)
 
 
 def run_batch(
