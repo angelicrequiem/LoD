@@ -11,7 +11,7 @@ Turnkey AI voice acting pipeline and native **Severed Chains 3.0.0** Java mod fo
    - Hooks live `legend.game.Text.textboxText_800bdf38[0..7]` pages (`HAS_NAME` speaker headers, `MULTIBOX`, and `BUTTON` page breaks) with dual-textbox deduplication.
    - Multi-tier FNV-1a 64-bit lookup (`voice_index.tsv`) with **exact cut-level disambiguation (`SMxx_Cyyy`)** via `Scus94491BpeSegment_8005.submapCut_80052c30` so repeated phrases across cuts always match the right speaker.
    - Asynchronous FFmpeg/JavaCV decoding on `GameEngine.AUDIO_THREAD` (OpenAL) with **click-free 35 ms fade-outs**, **smooth BGM ducking**, and **lossless real-time active-speech loudness normalization** (`-16 dBFS` RMS target + soft-knee peak limiter).
-   - Adds **AI Voice Acting**, **Voice Volume**, **Voice BGM Ducking**, and **Voice Loudness Normalization** to **Settings → Audio**, plus an editable **Replay Voice Line** hotkey (default **`F8`**) in **Controls**.
+   - Adds **AI Voice Acting**, **Voice Volume**, **Voice BGM Ducking**, **Voice Loudness Normalization**, and **Check for Updates on Launch** to **Settings → Audio**, plus an editable **Replay Voice Line** hotkey (default **`F8`**) in **Controls**.
 2. **106-Voice High-Fantasy Casting Roster** (`config/cast.json` & `config/main_characters.json`):
    - **9 Playable Characters** (`Dart Feld`, `Shana`, `Lavitz Slambert`, `Rose`, `Haschel`, `Albert`, `Meru`, `Kongol`, `Miranda`) and **5 Key NPCs & Villains** (`Lloyd`, `Zieg Feld / Emperor Diaz`, `Melbu Frahma`, `Emperor Doel`, `Lenus`).
    - **69 Named Story NPCs & Bosses** across all 4 discs plus `Narrator`.
@@ -30,6 +30,20 @@ Turnkey AI voice acting pipeline and native **Severed Chains 3.0.0** Java mod fo
    ```
 2. Copy `.env.example` to `.env` and add your `GEMINI_API_KEY`.
 3. Update `severed_chains_dir` and `install_dir` in `config/pack.json` if your Severed Chains installation is not at `C:\Recomp Library\severed-chains`.
+
+## Custom Installer & Auto-Updater
+
+A dark-themed GUI installer is included in `installer/`:
+
+- **Launch the installer:** Double-click `installer\Run Installer.cmd` (or run `python installer\lod_voice_installer.py`).
+- **Auto-detects Severed Chains** and shows currently installed JAR/voice counts.
+- **Checks for updates on launch** against `https://github.com/angelicrequiem/LoD/releases/latest` (with a toggle checkbox and manual **Check for Updates** button).
+- **Live download bar & extraction bar:** Automatically uses a local `lod_ai_voice_voices_full.zip` if placed beside the installer (or in `build/release/`), or streams it from GitHub Releases with MB progress, speed, ETA, and clean Cancel support.
+- **Package a GitHub Release locally:**
+  ```powershell
+  .\.venv\Scripts\python.exe installer\build_release.py
+  ```
+  Outputs `lod_ai_voice.jar`, `lod_ai_voice_voices_full.zip` (~585 MB, `ZIP_STORED` for fast extraction), and `release_manifest.json` (with SHA-256 checksums) into `build\release\`.
 
 ## Building the Voice Pack
 

@@ -30,8 +30,14 @@ import org.legendofdragoon.modloader.events.EventListener;
 import org.legendofdragoon.modloader.registries.Registrar;
 import org.legendofdragoon.modloader.registries.RegistryDelegate;
 
+import java.io.InputStream;
+import java.net.HttpURLConnection;
+import java.net.URI;
+import java.nio.charset.StandardCharsets;
 import java.nio.file.Path;
 import java.util.List;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
 import static legend.core.GameEngine.AUDIO_THREAD;
 import static legend.core.GameEngine.CONFIG;
@@ -47,6 +53,9 @@ import static legend.core.GameEngine.CONFIG;
 @EventListener
 public final class LodAiVoiceMod {
   public static final String MOD_ID = "lod_ai_voice";
+  public static final String MOD_VERSION = "1.0.0";
+  private static final String GITHUB_LATEST_API = "https://api.github.com/repos/angelicrequiem/LoD/releases/latest";
+  private static final Pattern TAG_NAME_PATTERN = Pattern.compile("\"tag_name\"\\s*:\\s*\"([^\"]+)\"");
   private static final Logger LOGGER = LogManager.getFormatterLogger(LodAiVoiceMod.class);
 
   private static final Registrar<ConfigEntry<?>, ConfigRegistryEvent> CONFIG_REGISTRAR =
@@ -69,6 +78,11 @@ public final class LodAiVoiceMod {
 
   public static final RegistryDelegate<BoolConfigEntry> LOUDNESS_NORMALIZE_CONFIG = CONFIG_REGISTRAR.register(
     "loudness_normalize",
+    () -> new BoolConfigEntry(true, ConfigStorageLocation.GLOBAL, ConfigCategory.AUDIO)
+  );
+
+  public static final RegistryDelegate<BoolConfigEntry> CHECK_UPDATES_CONFIG = CONFIG_REGISTRAR.register(
+    "check_updates",
     () -> new BoolConfigEntry(true, ConfigStorageLocation.GLOBAL, ConfigCategory.AUDIO)
   );
 
@@ -243,7 +257,75 @@ public final class LodAiVoiceMod {
     voiceIndex = new VoiceIndex(voicesRoot);
     voiceIndex.reloadIfChanged();
     voiceSource = AUDIO_THREAD.addSource(new VoiceAudioSource());
-    LOGGER.info("Legend of Dragoon AI Voice Mod initialized (%d index keys from %s)", voiceIndex.size(), voicesRoot.toAbsolutePath());
+    LOGGER.info("Legend of Dragoon AI Voice Mod v%s initialized (%d index keys from %s)", MOD_VERSION, voiceIndex.size(), voicesRoot.toAbsolutePath());
+    if(getBoolConfig(CHECK_UPDATES_CONFIG, true)) {
+      startAsyncUpdateCheck();
+    }
+  }
+
+  private static void startAsyncUpdateCheck() {
+    final Thread t = new Thread(() -> {
+      try {
+        final HttpURLConnection conn = (HttpURLConnection)URI.create(GITHUB_LATEST_API).toURL().openConnection();
+        conn.setRequestMethod("GET");
+        conn.setConnectTimeout(5000);
+        conn.setReadTimeout(5000);
+        conn.setRequestProperty("Accept", "application/vnd.github+json");
+        conn.setRequestProperty("User-Agent", "LoD-AI-Voice-Mod/" + MOD_VERSION);
+        final int code = conn.getResponseCode();
+        if(code == 404) {
+          return;
+        }
+        if(code != 200) {
+          LOGGER.debug("Update check returned HTTP %d", code);
+          return;
+        }
+        final String body;
+        try(final InputStream in = conn.getInputStream()) {
+          body = new String(in.readAllBytes(), StandardCharsets.UTF_8);
+        }
+        final Matcher m = TAG_NAME_PATTERN.matcher(body);
+        if(m.find()) {
+          final String remoteTag = m.group(1).trim();
+          if(isNewerVersion(remoteTag, MOD_VERSION)) {
+            LOGGER.info("AI Voice Mod UPDATE AVAILABLE: %s (installed v%s) — https://github.com/angelicrequiem/LoD/releases", remoteTag, MOD_VERSION);
+          } else {
+            LOGGER.info("AI Voice Mod is up to date (%s).", remoteTag);
+          }
+        }
+      } catch(final Throwable ignored) {
+        // Offline or network restricted — never disrupt gameplay
+      }
+    }, "LOD_VOICE_UPDATE_CHECK");
+    t.setDaemon(true);
+    t.start();
+  }
+
+  private static boolean isNewerVersion(final String remoteTag, final String localVer) {
+    final String[] r = remoteTag.replaceFirst("^[vV]", "").split("\\.");
+    final String[] l = localVer.replaceFirst("^[vV]", "").split("\\.");
+    final int len = Math.max(r.length, l.length);
+    for(int i = 0; i < len; i++) {
+      final int rv = i < r.length ? parseIntPrefix(r[i]) : 0;
+      final int lv = i < l.length ? parseIntPrefix(l[i]) : 0;
+      if(rv != lv) {
+        return rv > lv;
+      }
+    }
+    return false;
+  }
+
+  private static int parseIntPrefix(final String s) {
+    int val = 0;
+    for(int i = 0; i < s.length(); i++) {
+      final char ch = s.charAt(i);
+      if(ch >= '0' && ch <= '9') {
+        val = val * 10 + (ch - '0');
+      } else {
+        break;
+      }
+    }
+    return val;
   }
 
   private static boolean getBoolConfig(final RegistryDelegate<BoolConfigEntry> entry, final boolean fallback) {
