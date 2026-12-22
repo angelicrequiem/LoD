@@ -1,4 +1,4 @@
-"""Gemini Batch API TTS runner for full-game Legend of Dragoon (Severed Chains) voice pack generation.
+"""Gemini Batch API TTS runner for full-game Legend of Dragoon (LoD Reborn) voice pack generation.
 
 Uses POST /v1beta/models/gemini-3.8-flash-tts:batchGenerateContent (or gemini-3.8-flash-lite-tts):
   - Bypasses the Tier-1 synchronous daily cap for gemini-3.8-flash-tts.

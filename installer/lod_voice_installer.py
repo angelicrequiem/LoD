@@ -1,8 +1,8 @@
-"""Custom GUI Installer & Updater for The Legend of Dragoon: Severed Chains AI Voice Mod.
+"""Custom GUI Installer & Updater for The Legend of Dragoon: Legend of Dragoon: Reborn AI Voice Mod.
 
 Features:
   - Bundled dark fantasy UI (no extra runtime dependencies beyond Python stdlib + optional requests).
-  - Embeds / locates lod_ai_voice.jar automatically and detects Severed Chains installations.
+  - Embeds / locates lod_ai_voice.jar automatically and detects game installations.
   - Checks GitHub Releases (angelicrequiem/LoD) for updates automatically on launch.
   - Streams large voice pack archives with a live download bar (MB, speed, ETA, Cancel support)
     or installs instantly from a local/bundled lod_ai_voice_voices_full.zip.
@@ -30,7 +30,7 @@ from typing import Any
 import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
 
-APP_NAME = "LoD: Severed Chains — AI Voice Mod Installer"
+APP_NAME = "The Legend of Dragoon: Reborn — AI Voice Mod Installer"
 MOD_VERSION = "1.0.0"
 GITHUB_REPO = "angelicrequiem/LoD"
 GITHUB_LATEST_API = f"https://api.github.com/repos/{GITHUB_REPO}/releases/latest"
@@ -272,7 +272,7 @@ class LoDInstallerApp(tk.Tk):
         ).pack(anchor="w")
         tk.Label(
             left,
-            text=f"Severed Chains AI Voice Mod — Installer & Updater (v{MOD_VERSION})",
+            text=f"Legend of Dragoon: Reborn AI Voice Mod — Installer & Updater (v{MOD_VERSION})",
             font=("Segoe UI", 10),
             fg=FG_MUTED,
             bg="#18121e",
@@ -307,8 +307,8 @@ class LoDInstallerApp(tk.Tk):
         body = tk.Frame(self, bg=BG_DARK)
         body.pack(fill="both", expand=True, padx=22, pady=16)
 
-        # Card 1: Severed Chains Folder
-        c1 = self._card(body, "1. Severed Chains Installation Folder")
+        # Card 1: LoD Reborn Folder
+        c1 = self._card(body, "1. Game Installation Folder")
         row1 = tk.Frame(c1, bg=BG_CARD)
         row1.pack(fill="x", pady=(4, 4))
         tk.Entry(
@@ -498,7 +498,7 @@ class LoDInstallerApp(tk.Tk):
 
         self.btn_launch = tk.Button(
             footer,
-            text="Launch Severed Chains",
+            text="Launch Game",
             command=self._launch_game,
             bg=BG_INPUT,
             fg=ACCENT_GOLD,
@@ -570,7 +570,7 @@ class LoDInstallerApp(tk.Tk):
     def _refresh_sc_status(self) -> None:
         sc_dir = Path(self.sc_dir_var.get().strip())
         if not sc_dir.is_dir():
-            self.sc_status_var.set("Folder not found. Select your Severed Chains directory.")
+            self.sc_status_var.set("Folder not found. Select your game directory.")
             self.lbl_sc_status.configure(fg="#e07070")
             return
         info = inspect_installed_mod(sc_dir)
@@ -579,7 +579,7 @@ class LoDInstallerApp(tk.Tk):
         ver_txt = f" (v{info['installed_version']})" if info["installed_version"] else ""
         voice_txt = f"{info['mp3_count']:,} MP3s / {info['index_keys']:,} index keys"
         if valid:
-            self.sc_status_var.set(f"Detected Severed Chains — {jar_txt}{ver_txt}, {voice_txt}")
+            self.sc_status_var.set(f"Detected game install — {jar_txt}{ver_txt}, {voice_txt}")
             self.lbl_sc_status.configure(fg=ACCENT_GREEN if info["jar_exists"] and info["mp3_count"] else ACCENT_GOLD)
         else:
             self.sc_status_var.set(f"Warning: lod-game-*.jar not found here — {jar_txt}, {voice_txt}")
@@ -609,7 +609,7 @@ class LoDInstallerApp(tk.Tk):
             return
         sc_dir = Path(self.sc_dir_var.get().strip())
         if not self.sc_dir_var.get().strip():
-            messagebox.showerror(APP_NAME, "Please select your Severed Chains installation folder.")
+            messagebox.showerror(APP_NAME, "Please select your game installation folder.")
             return
         if not self.install_jar_var.get() and not self.install_voices_var.get():
             messagebox.showwarning(APP_NAME, "Select at least one component to install.")

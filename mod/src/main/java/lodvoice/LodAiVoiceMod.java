@@ -43,11 +43,11 @@ import static legend.core.GameEngine.AUDIO_THREAD;
 import static legend.core.GameEngine.CONFIG;
 
 /**
- * Native Severed Chains AI Voice Mod.
+ * Native Legend of Dragoon: Reborn AI Voice Mod.
  *
  * Hooks live dialogue textboxes via RenderEvent (zero game JAR modifications),
  * resolves each page through mods/lod_ai_voice/voices/voice_index.tsv, and streams
- * voiced MP3 clips directly through Severed Chains' OpenAL AudioThread with BGM ducking.
+ * voiced MP3 clips directly through OpenAL AudioThread with BGM ducking.
  */
 @Mod(id = LodAiVoiceMod.MOD_ID, version = "^3.0.0")
 @EventListener

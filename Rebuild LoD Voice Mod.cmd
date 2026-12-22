@@ -9,5 +9,5 @@ if errorlevel 1 (
   exit /b 1
 )
 echo.
-echo Legend of Dragoon AI Voice Mod compiled and installed to Severed Chains.
+echo Legend of Dragoon AI Voice Mod compiled and installed to LoD Reborn.
 pause

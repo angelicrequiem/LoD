@@ -22,7 +22,7 @@ import static org.lwjgl.openal.AL10.AL_FORMAT_MONO16;
 import static org.lwjgl.openal.AL10.AL_FORMAT_STEREO16;
 
 /**
- * Native Severed Chains AudioSource for AI Voice playback.
+ * Native LoD Reborn AudioSource for AI Voice playback.
  *
  * - Decodes MP3/WAV asynchronously via bundled FFmpegFrameGrabber (zero UI frame drops).
  * - Streams 10 ms PCM chunks through OpenAL buffers on GameEngine.AUDIO_THREAD.
@@ -142,7 +142,7 @@ public final class VoiceAudioSource extends AudioSource {
     }
   }
 
-  /** Called every render frame to smoothly duck/restore Severed Chains BGM volume (frame-rate independent). */
+  /** Called every render frame to smoothly duck/restore LoD Reborn BGM volume (frame-rate independent). */
   public void updateBgmDucking() {
     final long now = System.nanoTime();
     final float dtSec = this.lastDuckNanos == 0L

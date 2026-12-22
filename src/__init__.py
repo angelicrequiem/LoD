@@ -1,1 +1,1 @@
-"""Legend of Dragoon: Severed Chains AI Voice Mod & Pack Builder."""
+"""Legend of Dragoon: Legend of Dragoon: Reborn AI Voice Mod & Pack Builder."""

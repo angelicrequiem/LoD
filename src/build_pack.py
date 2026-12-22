@@ -65,7 +65,7 @@ def _load_or_extract_manifest(slice_name: str, sc_override: str | None = None) -
 
 
 def write_voice_index(manifest: dict[str, Any], voices_dir: Path) -> int:
-    """Write voice_index.tsv with multi-tier FNV-1a 64-bit hashes matching the Severed Chains Java voice mod.
+    """Write voice_index.tsv with multi-tier FNV-1a 64-bit hashes matching the LoD Reborn Java voice mod.
 
     Lookup tiers (highest specificity first):
       0. SM{submap_id:02d}_C{cut:03d}|{speaker_norm}|{full_norm} (exact cut disambiguation)
@@ -80,7 +80,7 @@ def write_voice_index(manifest: dict[str, Any], voices_dir: Path) -> int:
       6. {full_norm}  (and {speaker_norm} {full_norm})
     """
     lines_out = [
-        "# Legend of Dragoon: Severed Chains AI Voice Pack Index (FNV-1a 64-bit hex -> relative MP3 path)",
+        "# Legend of Dragoon: LoD Reborn AI Voice Pack Index (FNV-1a 64-bit hex -> relative MP3 path)",
         "# Tiers: SMxx_Cyyy|* -> SMxx|speaker|full -> SMxx|full -> SMxx|speaker|first -> SMxx|first -> speaker|full -> full",
     ]
     seen_hashes: set[str] = set()
@@ -477,10 +477,10 @@ def cmd_verify(args: argparse.Namespace) -> int:
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Legend of Dragoon: Severed Chains AI Voice Pack Builder")
+    ap = argparse.ArgumentParser(description="Legend of Dragoon: LoD Reborn AI Voice Pack Builder")
     sub = ap.add_subparsers(dest="cmd", required=True)
 
-    p_ext = sub.add_parser("extract", help="Extract dialogue script from Severed Chains files/SECT")
+    p_ext = sub.add_parser("extract", help="Extract dialogue script from LoD Reborn files/SECT")
     p_ext.add_argument("--slice", default="opening_slice")
     p_ext.add_argument("--submaps", default=None, help="Comma-separated submap IDs (e.g. 1,2,3,4)")
     p_ext.add_argument("--out-name", default=None)
@@ -512,7 +512,7 @@ def main() -> int:
     p_gen.add_argument("--force", action="store_true")
     p_gen.add_argument("--sc-dir", default=None)
 
-    p_ins = sub.add_parser("install", help="Install voice clips & voice_index.tsv into Severed Chains")
+    p_ins = sub.add_parser("install", help="Install voice clips & voice_index.tsv into LoD Reborn")
     p_ins.add_argument("--slice", default="opening_slice")
     p_ins.add_argument("--dest", default=None)
     p_ins.add_argument("--sc-dir", default=None)

@@ -310,7 +310,7 @@ class GeminiVoiceEngine:
         out_mp3: Path,
         out_wav: Path | None = None,
     ) -> dict[str, Any]:
-        """Synthesize a single dialogue page and encode it to MP3 for Severed Chains."""
+        """Synthesize a single dialogue page and encode it to MP3 for LoD Reborn."""
 
         def _run():
             return self.client.interactions.create(

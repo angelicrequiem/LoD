@@ -1,4 +1,4 @@
-"""Compiles and installs the Severed Chains native Java voice mod (mods/lod_ai_voice.jar)."""
+"""Compiles and installs the LoD Reborn native Java voice mod (mods/lod_ai_voice.jar)."""
 
 from __future__ import annotations
 

@@ -1,4 +1,4 @@
-"""End-to-end automated tests for Legend of Dragoon: Severed Chains AI Voice Mod & Pipeline."""
+"""End-to-end automated tests for Legend of Dragoon: Legend of Dragoon: Reborn AI Voice Mod & Pipeline."""
 
 from __future__ import annotations
 

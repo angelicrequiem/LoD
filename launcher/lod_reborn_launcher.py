@@ -1,8 +1,8 @@
-"""Legend of Dragoon: Reborn — Unified Full-Game Installer & Launcher for Severed Chains.
+"""Legend of Dragoon: Reborn — Unified Full-Game Installer & Launcher for LoD Reborn.
 
 Modeled after the Tales of Destiny Reborn launcher, combining:
   - Home / Play dashboard (engine, 4-disc, AI Voice Mod, and update status at a glance)
-  - Full Setup & 4-Disc Manager (detect/download Severed Chains + validate/copy Disc 1-4 images)
+  - Full Setup & 4-Disc Manager (detect/download LoD Reborn + validate/copy Disc 1-4 images)
   - Mods & Assets Installer (bundled JAR + live GitHub Releases download bar w/ SHA-256 & zip-slip protection)
   - Tools & Maintenance (Desktop shortcut, folder shortcuts, debug launch, clean mod uninstall preserving saves)
   - Automatic "Check for Updates on Launch" against GitHub Releases (angelicrequiem/LoD)
@@ -439,7 +439,7 @@ class LoDRebornApp(tk.Tk):
         tk.Label(hero, text="The Legend of Dragoon: Reborn", font=("Georgia", 20, "bold"), fg=ACCENT_GOLD, bg="#20141c").pack(anchor="w", padx=18, pady=(16, 2))
         tk.Label(
             hero,
-            text="Severed Chains 3.0.0  •  Full 4-Disc AI Voice Mod  •  Auto-Updater",
+            text="LoD Reborn 3.0.0  •  Full 4-Disc AI Voice Mod  •  Auto-Updater",
             font=("Segoe UI", 10),
             fg=FG_MUTED,
             bg="#20141c",
@@ -481,7 +481,7 @@ class LoDRebornApp(tk.Tk):
 
         # Status card
         sc = self._card(frame, "Installation Status")
-        self.lbl_engine = self._status_row(sc, "Severed Chains Engine:", self.engine_status_var)
+        self.lbl_engine = self._status_row(sc, "Game Engine:", self.engine_status_var)
         self.lbl_discs = self._status_row(sc, "Game Discs (isos/):", self.discs_status_var)
         self.lbl_mod = self._status_row(sc, "AI Voice Mod:", self.mod_status_var)
         self.lbl_upd = self._status_row(sc, "Updates:", self.update_detail_var)
@@ -513,7 +513,7 @@ class LoDRebornApp(tk.Tk):
     def _build_setup_page(self, parent: tk.Widget) -> tk.Frame:
         frame = tk.Frame(parent, bg=BG_DARK)
 
-        c1 = self._card(frame, "Severed Chains Installation Folder")
+        c1 = self._card(frame, "Game Installation Folder")
         r1 = tk.Frame(c1, bg=BG_CARD)
         r1.pack(fill="x", pady=(2, 6))
         tk.Entry(r1, textvariable=self.sc_dir_var, bg=BG_INPUT, fg=FG_TEXT, insertbackground=FG_TEXT, relief="flat", font=("Consolas", 10)).pack(side="left", fill="x", expand=True, ipady=6, padx=(0, 8))
@@ -523,7 +523,7 @@ class LoDRebornApp(tk.Tk):
         r2.pack(fill="x")
         tk.Button(
             r2,
-            text="Download / Install Severed Chains Engine",
+            text="Download / Install Game Engine",
             command=self.start_sc_download,
             bg=ACCENT_BLUE,
             fg="#0e1118",
@@ -549,7 +549,7 @@ class LoDRebornApp(tk.Tk):
         c2 = self._card(frame, "4-Disc PS1 Image Setup (Bring Your Own Legal Discs)")
         tk.Label(
             c2,
-            text="Select your Disc 1–4 .bin/.cue (or .iso) files. They will be copied into Severed Chains' isos\\ folder automatically.",
+            text="Select your Disc 1–4 .bin/.cue (or .iso) files. They will be copied into game isos\\ folder automatically.",
             font=("Segoe UI", 9),
             fg=FG_MUTED,
             bg=BG_CARD,
@@ -677,7 +677,7 @@ class LoDRebornApp(tk.Tk):
         c3 = self._card(frame, "Uninstall AI Voice Mod (Saves Are Preserved)")
         tk.Label(
             c3,
-            text="Removes mods\\lod_ai_voice.jar and mods\\lod_ai_voice\\. Your Severed Chains saves and discs are never touched.",
+            text="Removes mods\\lod_ai_voice.jar and mods\\lod_ai_voice\\. Your game saves and discs are never touched.",
             font=("Segoe UI", 9),
             fg=FG_MUTED,
             bg=BG_CARD,
@@ -757,7 +757,7 @@ class LoDRebornApp(tk.Tk):
     def _add_disc_file(self, disc_num: int) -> None:
         sc_dir = Path(self.sc_dir_var.get().strip())
         if not sc_dir.is_dir():
-            messagebox.showerror(APP_TITLE, "Set a valid Severed Chains folder first.")
+            messagebox.showerror(APP_TITLE, "Set a valid game folder first.")
             return
         files = filedialog.askopenfilenames(
             title=f"Select Disc {disc_num} image (.bin/.cue or .iso)",
@@ -827,7 +827,7 @@ class LoDRebornApp(tk.Tk):
     def _sc_download_worker(self, sc_dir: Path) -> None:
         tmp_zip = Path(os.environ.get("TEMP") or Path.home()) / "sc_latest.zip"
         try:
-            self.events.put(("status", "Fetching latest Severed Chains release..."))
+            self.events.put(("status", "Fetching latest game engine release..."))
             rel = fetch_json(SC_GITHUB_LATEST_API, timeout=12.0)
             win_asset = None
             for a in rel.get("assets") or []:
@@ -836,12 +836,12 @@ class LoDRebornApp(tk.Tk):
                     win_asset = a
                     break
             if not win_asset:
-                raise RuntimeError("Could not find Windows zip in Severed Chains releases. Opening browser page.")
+                raise RuntimeError("Could not find Windows zip in game engine releases. Opening browser page.")
             self.events.put(("log", f"[engine] Downloading {win_asset['name']}..."))
-            self._download_file(win_asset["browser_download_url"], tmp_zip, "Severed Chains")
-            self.events.put(("status", "Extracting Severed Chains..."))
+            self._download_file(win_asset["browser_download_url"], tmp_zip, "LoD Reborn")
+            self.events.put(("status", "Extracting game engine..."))
             self._extract_zip_safe(tmp_zip, sc_dir, "Extracting Engine")
-            self.events.put(("done", "Severed Chains engine installed!"))
+            self.events.put(("done", "game engine installed!"))
         except Exception as exc:
             self.events.put(("error", str(exc)))
         finally:
@@ -1032,7 +1032,7 @@ class LoDRebornApp(tk.Tk):
                 except Exception as exc:
                     messagebox.showerror(APP_TITLE, f"Launch failed: {exc}")
                     return
-        messagebox.showinfo(APP_TITLE, f"Severed Chains launcher not found in:\n{sc_dir}\n\nUse the Setup & 4 Discs tab.")
+        messagebox.showinfo(APP_TITLE, f"Game launcher not found in:\n{sc_dir}\n\nUse the Setup & 4 Discs tab.")
 
     def _poll_events(self) -> None:
         try:

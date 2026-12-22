@@ -1,6 +1,6 @@
-"""Exact Legend of Dragoon (Severed Chains) script & dialogue extractor.
+"""Exact Legend of Dragoon (LoD Reborn) script & dialogue extractor.
 
-Reads Severed Chains' unpacked assets directly:
+Reads LoD Reborn' unpacked assets directly:
   - files/SUBMAP/NEWROOT.RDT (cut -> disc & DRGN2x file index)
   - files/SECT/DRGN21.BIN .. DRGN24.BIN (all submap controller & object scripts)
   - files/SECT/DRGN1.BIN (in-battle story & boss dialogue scripts)
@@ -8,7 +8,7 @@ Reads Severed Chains' unpacked assets directly:
 Decodes LodString 16-bit character encoding, splits multi-page textboxes on
 MULTIBOX (0xa3) and BUTTON (0xa2) control codes matching legend.game.Text,
 extracts yellow speaker headers (HAS_NAME / textType == 4), and produces
-multi-tier FNV-1a 64-bit hash keys matching the Severed Chains Java voice mod.
+multi-tier FNV-1a 64-bit hash keys matching the LoD Reborn Java voice mod.
 """
 
 from __future__ import annotations
@@ -433,7 +433,7 @@ def _read_inline_string_table(ops: tuple[int, ...], tbl_word: int) -> list[int]:
 
 
 def scan_script_file(path: Path, known_speakers: set[str] | None = None) -> list[dict[str, Any]]:
-    """Scan a single Severed Chains ScriptFile binary for all textbox CALL instructions."""
+    """Scan a single LoD Reborn ScriptFile binary for all textbox CALL instructions."""
     raw = path.read_bytes()
     n_words = len(raw) // 4
     if n_words < 4:
@@ -670,7 +670,7 @@ def iter_newroot_submap_scripts(
     """Enumerate unique (disc, script_dir, cut, submap_id) entries from NEWROOT.RDT."""
     newroot_path = severed_chains_dir / "files" / "SUBMAP" / "NEWROOT.RDT"
     if not newroot_path.is_file():
-        raise FileNotFoundError(f"Missing Severed Chains NEWROOT.RDT: {newroot_path}")
+        raise FileNotFoundError(f"Missing LoD Reborn NEWROOT.RDT: {newroot_path}")
     data = newroot_path.read_bytes()
 
     entries: list[dict[str, Any]] = []
@@ -930,7 +930,7 @@ def extract_manifest(
             unique_clips.add(e["canonical_id"])
 
     return {
-        "game": "The Legend of Dragoon (Severed Chains)",
+        "game": "The Legend of Dragoon (LoD Reborn)",
         "slice": slice_name,
         "summary": {
             "total_pages": len(lines),
